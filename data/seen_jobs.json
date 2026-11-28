@@ -1,34 +1,6 @@
 {
   "__daily_alerts__": {
-    "2026-11-28": 6
-  },
-  "8032052003": {
-    "first_seen": "2026-11-21T10:44:35.730482+00:00",
-    "updated_at": "2026-10-29T13:04:10-04:00",
-    "title": "Threat Researcher",
-    "company": "abnormalsecurity",
-    "alerted": true
-  },
-  "4690064006": {
-    "first_seen": "2026-11-21T10:44:38.004687+00:00",
-    "updated_at": "2026-11-23T22:13:55-05:00",
-    "title": "Cybersecurity Engineer",
-    "company": "accenturefederalservices",
-    "alerted": true
-  },
-  "4728513005": {
-    "first_seen": "2026-11-21T10:44:38.476090+00:00",
-    "updated_at": "2026-10-20T12:21:38-04:00",
-    "title": "Application Security Engineer",
-    "company": "gleanwork",
-    "alerted": true
-  },
-  "8233889": {
-    "first_seen": "2026-11-21T10:44:39.538081+00:00",
-    "updated_at": "2026-11-19T12:12:27-05:00",
-    "title": "Offensive Security Engineer",
-    "company": "stripe",
-    "alerted": true
+    "2026-11-28": 10
   },
   "8843577002": {
     "first_seen": "2026-11-21T17:46:34.848193+00:00",
@@ -287,6 +259,34 @@
     "updated_at": "2026-11-19T13:21:17-05:00",
     "title": "Security Engineer",
     "company": "mixpanel",
+    "alerted": true
+  },
+  "8032052003": {
+    "first_seen": "2026-11-28T17:31:21.632739+00:00",
+    "updated_at": "2026-10-29T13:04:10-04:00",
+    "title": "Threat Researcher",
+    "company": "abnormalsecurity",
+    "alerted": true
+  },
+  "4690064006": {
+    "first_seen": "2026-11-28T17:31:25.114164+00:00",
+    "updated_at": "2026-11-23T22:13:55-05:00",
+    "title": "Cybersecurity Engineer",
+    "company": "accenturefederalservices",
+    "alerted": true
+  },
+  "4728513005": {
+    "first_seen": "2026-11-28T17:31:25.707172+00:00",
+    "updated_at": "2026-10-20T12:21:38-04:00",
+    "title": "Application Security Engineer",
+    "company": "gleanwork",
+    "alerted": true
+  },
+  "8233889": {
+    "first_seen": "2026-11-28T17:31:27.180014+00:00",
+    "updated_at": "2026-11-19T12:12:27-05:00",
+    "title": "Offensive Security Engineer",
+    "company": "stripe",
     "alerted": true
   }
 }
