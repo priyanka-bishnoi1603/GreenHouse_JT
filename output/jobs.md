@@ -2,6 +2,51 @@
 _Filtered: USA/Remote · Cybersecurity & SOC roles only_
 
 
+## 📅 Run: 2026-12-01 01:56 UTC
+
+### 🆕 Intermediate Security Engineer, Security Incident Response Team (SIRT)
+**gitlab** · Security Operations
+📍 Remote, United States &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/gitlab/jobs/8950027002)
+🕐 Updated: `2026-11-23T13:15:55-05:00` &nbsp;|&nbsp; ID: `8950027002`
+
+---
+### 🔄 Information Systems Security Engineer (ISSE)
+**accenturefederalservices** · 56219060 - AFS Cyber Strategy Risk and Architecture
+📍 Colorado Springs, CO &nbsp;|&nbsp; 🔗 [Apply Here](https://boards.greenhouse.io/accenturefederalservices/jobs/4719910006?gh_jid=4719910006)
+🕐 Updated: `2026-11-30T18:27:49-05:00` &nbsp;|&nbsp; ID: `4719910006`
+
+---
+### 🔄 Personnel Security Analyst
+**accenturefederalservices** · 58282650 - AFS Personnel Security
+📍 San Antonio, TX &nbsp;|&nbsp; 🔗 [Apply Here](https://boards.greenhouse.io/accenturefederalservices/jobs/4726020006?gh_jid=4726020006)
+🕐 Updated: `2026-11-30T15:20:39-05:00` &nbsp;|&nbsp; ID: `4726020006`
+
+---
+### 🔄 Autonomous Systems Security Engineer
+**anthropic** · Security
+📍 Remote-Friendly (Travel Required) | San Francisco, CA &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/anthropic/jobs/5462972008)
+🕐 Updated: `2026-11-30T19:42:30-05:00` &nbsp;|&nbsp; ID: `5462972008`
+
+---
+### 🔄 Security Engineer, Detection & Response
+**anthropic** · Security
+📍 San Francisco, CA | New York City, NY | Seattle, WA; Washington, DC &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/anthropic/jobs/4982193008)
+🕐 Updated: `2026-11-30T19:42:30-05:00` &nbsp;|&nbsp; ID: `4982193008`
+
+---
+### 🔄 Security Engineer, Offensive Security
+**anthropic** · Security
+📍 Remote-Friendly, United States; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/anthropic/jobs/5418977008)
+🕐 Updated: `2026-11-30T19:42:30-05:00` &nbsp;|&nbsp; ID: `5418977008`
+
+---
+### 🔄 Security Engineer, RF and Technical Surveillance Countermeasures
+**anthropic** · Security
+📍 Remote-Friendly (Travel Required) | San Francisco, CA &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/anthropic/jobs/5476579008)
+🕐 Updated: `2026-11-30T19:42:30-05:00` &nbsp;|&nbsp; ID: `5476579008`
+
+---
+
 ## 📅 Run: 2026-11-29 03:30 UTC
 
 ### 🆕 Application Security Engineer II
