@@ -2,6 +2,87 @@
 _Filtered: USA/Remote · Cybersecurity & SOC roles only_
 
 
+## 📅 Run: 2026-12-01 18:44 UTC
+
+### 🆕 AI Security Engineer
+**veracode** · Research and Security
+📍 Burlington, MA OR US Remote &nbsp;|&nbsp; 🔗 [Apply Here](https://www.veracode.com/career/job?gh_jid=8963033002)
+🕐 Updated: `2026-12-01T12:29:34-05:00` &nbsp;|&nbsp; ID: `8963033002`
+
+---
+### 🆕 Cloud Security Engineer
+**accenturefederalservices** · 60024449 - AFS Cyber Resilience and Defense
+📍 Chantilly, VA &nbsp;|&nbsp; 🔗 [Apply Here](https://boards.greenhouse.io/accenturefederalservices/jobs/4728481006?gh_jid=4728481006)
+🕐 Updated: `2026-11-23T22:13:55-05:00` &nbsp;|&nbsp; ID: `4728481006`
+
+---
+### 🆕 Cyber Incident Response Analyst
+**accenturefederalservices** · 60024449 - AFS Cyber Resilience and Defense
+📍 Leesburg, VA &nbsp;|&nbsp; 🔗 [Apply Here](https://boards.greenhouse.io/accenturefederalservices/jobs/4721038006?gh_jid=4721038006)
+🕐 Updated: `2026-11-23T22:13:55-05:00` &nbsp;|&nbsp; ID: `4721038006`
+
+---
+### 🆕 Cyber Threat Intelligence Analyst
+**accenturefederalservices** · 60024449 - AFS Cyber Resilience and Defense
+📍 Lorton, VA &nbsp;|&nbsp; 🔗 [Apply Here](https://boards.greenhouse.io/accenturefederalservices/jobs/4725690006?gh_jid=4725690006)
+🕐 Updated: `2026-11-23T22:13:55-05:00` &nbsp;|&nbsp; ID: `4725690006`
+
+---
+### 🆕 Information Systems Security Engineer (ISSE)
+**accenturefederalservices** · 60038769 - AFS Secure Digital Core
+📍 Arlington, VA &nbsp;|&nbsp; 🔗 [Apply Here](https://boards.greenhouse.io/accenturefederalservices/jobs/4719692006?gh_jid=4719692006)
+🕐 Updated: `2026-11-23T22:13:55-05:00` &nbsp;|&nbsp; ID: `4719692006`
+
+---
+### 🆕 Platform Security Engineer
+**gleanwork** · Engineering
+📍 Remote - US &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/gleanwork/jobs/4728507005)
+🕐 Updated: `2026-10-29T03:25:45-04:00` &nbsp;|&nbsp; ID: `4728507005`
+
+---
+### 🆕 Product Security Engineer, Offensive Security
+**coinbase** · Security & Privacy
+📍 Dallas, TX &nbsp;|&nbsp; 🔗 [Apply Here](https://www.coinbase.com/careers/positions/8394654?gh_jid=8394654)
+🕐 Updated: `2026-12-01T12:17:03-05:00` &nbsp;|&nbsp; ID: `8394654`
+
+---
+### 🆕 Offensive Security Engineer
+**robinhood** · Security Division
+📍 Bellevue, WA &nbsp;|&nbsp; 🔗 [Apply Here](https://boards.greenhouse.io/robinhood/jobs/7460167?t=gh_src=&gh_jid=7460167)
+🕐 Updated: `2026-11-02T17:08:43-05:00` &nbsp;|&nbsp; ID: `7460167`
+
+---
+### 🔄 Autonomous Systems Security Engineer
+**anthropic** · Security
+📍 Remote-Friendly (Travel Required) | San Francisco, CA &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/anthropic/jobs/5462972008)
+🕐 Updated: `2026-12-01T13:29:50-05:00` &nbsp;|&nbsp; ID: `5462972008`
+
+---
+### 🔄 Security Engineer, Detection & Response
+**anthropic** · Security
+📍 San Francisco, CA | New York City, NY | Seattle, WA; Washington, DC &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/anthropic/jobs/4982193008)
+🕐 Updated: `2026-12-01T13:29:50-05:00` &nbsp;|&nbsp; ID: `4982193008`
+
+---
+### 🔄 Security Engineer, Offensive Security
+**anthropic** · Security
+📍 Remote-Friendly, United States; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/anthropic/jobs/5418977008)
+🕐 Updated: `2026-12-01T13:29:50-05:00` &nbsp;|&nbsp; ID: `5418977008`
+
+---
+### 🔄 Security Engineer, RF and Technical Surveillance Countermeasures
+**anthropic** · Security
+📍 Remote-Friendly (Travel Required) | San Francisco, CA &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/anthropic/jobs/5476579008)
+🕐 Updated: `2026-12-01T13:29:50-05:00` &nbsp;|&nbsp; ID: `5476579008`
+
+---
+### 🔄 Security Operations Analyst
+**gusto** · Security
+📍 Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/gusto/jobs/8348189)
+🕐 Updated: `2026-12-01T03:15:39-05:00` &nbsp;|&nbsp; ID: `8348189`
+
+---
+
 ## 📅 Run: 2026-12-01 01:56 UTC
 
 ### 🆕 Intermediate Security Engineer, Security Incident Response Team (SIRT)
