@@ -1,45 +1,10 @@
 {
   "__daily_alerts__": {
-    "2026-12-01": 9
-  },
-  "5462972008": {
-    "first_seen": "2026-11-25T04:35:35.132880+00:00",
-    "updated_at": "2026-12-01T13:29:50-05:00",
-    "title": "Autonomous Systems Security Engineer",
-    "company": "anthropic",
-    "alerted": true
-  },
-  "5476579008": {
-    "first_seen": "2026-11-25T04:35:35.150305+00:00",
-    "updated_at": "2026-12-01T13:29:50-05:00",
-    "title": "Security Engineer, RF and Technical Surveillance Countermeasures",
-    "company": "anthropic",
-    "alerted": true
-  },
-  "8375181": {
-    "first_seen": "2026-11-25T04:35:43.200388+00:00",
-    "updated_at": "2026-11-10T19:06:55-05:00",
-    "title": "Security Engineer, Product Security",
-    "company": "flexport",
-    "alerted": true
-  },
-  "8375179": {
-    "first_seen": "2026-11-25T04:35:43.200470+00:00",
-    "updated_at": "2026-11-10T19:13:37-05:00",
-    "title": "Security Engineer, Product Security",
-    "company": "flexport",
-    "alerted": false
-  },
-  "4726812006": {
-    "first_seen": "2026-11-25T14:57:59.575794+00:00",
-    "updated_at": "2026-11-23T22:13:55-05:00",
-    "title": "Cloud Security Specialist",
-    "company": "accenturefederalservices",
-    "alerted": true
+    "2026-12-02": 4
   },
   "8176398": {
     "first_seen": "2026-11-25T23:29:19.330023+00:00",
-    "updated_at": "2026-11-23T08:29:17-05:00",
+    "updated_at": "2026-12-01T17:42:20-05:00",
     "title": "Cloud Security Intern",
     "company": "tanium",
     "alerted": true
@@ -67,7 +32,7 @@
   },
   "8335066": {
     "first_seen": "2026-11-26T05:20:57.554655+00:00",
-    "updated_at": "2026-11-23T08:05:08-05:00",
+    "updated_at": "2026-12-01T17:42:21-05:00",
     "title": "Security Engineer",
     "company": "tanium",
     "alerted": true
@@ -95,14 +60,14 @@
   },
   "8331440": {
     "first_seen": "2026-11-26T05:21:05.424176+00:00",
-    "updated_at": "2026-11-12T17:21:52-05:00",
+    "updated_at": "2026-12-01T14:51:42-05:00",
     "title": "3D Print Optimization Engineer - June 2027 New Grads",
     "company": "formlabs",
     "alerted": true
   },
   "8331442": {
     "first_seen": "2026-11-26T05:21:05.424318+00:00",
-    "updated_at": "2026-11-12T17:21:52-05:00",
+    "updated_at": "2026-12-01T14:51:58-05:00",
     "title": "3D Print Optimization Engineer - June 2027 New Grads",
     "company": "formlabs",
     "alerted": false
@@ -179,7 +144,7 @@
   },
   "8348189": {
     "first_seen": "2026-11-28T09:11:23.808964+00:00",
-    "updated_at": "2026-12-01T03:15:39-05:00",
+    "updated_at": "2026-12-01T19:50:19-05:00",
     "title": "Security Operations Analyst",
     "company": "gusto",
     "alerted": true
@@ -295,5 +260,40 @@
     "title": "Offensive Security Engineer",
     "company": "robinhood",
     "alerted": true
+  },
+  "4726812006": {
+    "first_seen": "2026-12-02T15:18:35.202982+00:00",
+    "updated_at": "2026-11-23T22:13:55-05:00",
+    "title": "Cloud Security Specialist",
+    "company": "accenturefederalservices",
+    "alerted": true
+  },
+  "5462972008": {
+    "first_seen": "2026-12-02T15:18:35.621949+00:00",
+    "updated_at": "2026-12-01T13:29:50-05:00",
+    "title": "Autonomous Systems Security Engineer",
+    "company": "anthropic",
+    "alerted": true
+  },
+  "5476579008": {
+    "first_seen": "2026-12-02T15:18:35.639251+00:00",
+    "updated_at": "2026-12-01T13:29:50-05:00",
+    "title": "Security Engineer, RF and Technical Surveillance Countermeasures",
+    "company": "anthropic",
+    "alerted": true
+  },
+  "8375181": {
+    "first_seen": "2026-12-02T15:18:47.543772+00:00",
+    "updated_at": "2026-12-01T18:41:37-05:00",
+    "title": "Security Engineer, Product Security",
+    "company": "flexport",
+    "alerted": true
+  },
+  "8375179": {
+    "first_seen": "2026-12-02T15:18:47.543853+00:00",
+    "updated_at": "2026-12-01T18:29:02-05:00",
+    "title": "Security Engineer, Product Security",
+    "company": "flexport",
+    "alerted": false
   }
 }

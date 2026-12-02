@@ -2,6 +2,63 @@
 _Filtered: USA/Remote · Cybersecurity & SOC roles only_
 
 
+## 📅 Run: 2026-12-02 15:18 UTC
+
+### 🆕 Cloud Security Specialist
+**accenturefederalservices** · 60038769 - AFS Secure Digital Core
+📍 Washington, DC &nbsp;|&nbsp; 🔗 [Apply Here](https://boards.greenhouse.io/accenturefederalservices/jobs/4726812006?gh_jid=4726812006)
+🕐 Updated: `2026-11-23T22:13:55-05:00` &nbsp;|&nbsp; ID: `4726812006`
+
+---
+### 🆕 Autonomous Systems Security Engineer
+**anthropic** · Security
+📍 Remote-Friendly (Travel Required) | San Francisco, CA &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/anthropic/jobs/5462972008)
+🕐 Updated: `2026-12-01T13:29:50-05:00` &nbsp;|&nbsp; ID: `5462972008`
+
+---
+### 🆕 Security Engineer, RF and Technical Surveillance Countermeasures
+**anthropic** · Security
+📍 Remote-Friendly (Travel Required) | San Francisco, CA &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/anthropic/jobs/5476579008)
+🕐 Updated: `2026-12-01T13:29:50-05:00` &nbsp;|&nbsp; ID: `5476579008`
+
+---
+### 🆕 Security Engineer, Product Security
+**flexport** · Engineering, Security
+📍 U.S. Remote &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/flexport/jobs/8375181)
+🕐 Updated: `2026-12-01T18:41:37-05:00` &nbsp;|&nbsp; ID: `8375181`
+
+---
+### 🔄 Cloud Security Intern
+**tanium** · Engineering - Shared Services
+📍 Durham, NC (Hybrid) &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/tanium/jobs/8176398)
+🕐 Updated: `2026-12-01T17:42:20-05:00` &nbsp;|&nbsp; ID: `8176398`
+
+---
+### 🔄 Security Engineer
+**tanium** · Engineering - Cloud Operations
+📍 Remote, US &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/tanium/jobs/8335066)
+🕐 Updated: `2026-12-01T17:42:21-05:00` &nbsp;|&nbsp; ID: `8335066`
+
+---
+### 🔄 Security Operations Analyst
+**gusto** · Security
+📍 Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/gusto/jobs/8348189)
+🕐 Updated: `2026-12-01T19:50:19-05:00` &nbsp;|&nbsp; ID: `8348189`
+
+---
+### 🔄 3D Print Optimization Engineer - June 2027 New Grads
+**formlabs** · Materials Engineering
+📍 Somerville, MA &nbsp;|&nbsp; 🔗 [Apply Here](https://careers.formlabs.com/job/8331442/apply/?gh_jid=8331442)
+🕐 Updated: `2026-12-01T14:51:58-05:00` &nbsp;|&nbsp; ID: `8331442`
+
+---
+### 🔄 3D Print Optimization Engineer - June 2027 New Grads
+**formlabs** · Materials Engineering
+📍 Boston, MA &nbsp;|&nbsp; 🔗 [Apply Here](https://careers.formlabs.com/job/8331440/apply/?gh_jid=8331440)
+🕐 Updated: `2026-12-01T14:51:42-05:00` &nbsp;|&nbsp; ID: `8331440`
+
+---
+
 ## 📅 Run: 2026-12-01 18:44 UTC
 
 ### 🆕 AI Security Engineer
