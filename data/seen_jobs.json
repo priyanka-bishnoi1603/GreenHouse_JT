@@ -1,27 +1,6 @@
 {
   "__daily_alerts__": {
-    "2026-12-03": 11
-  },
-  "4688933006": {
-    "first_seen": "2026-11-26T23:59:46.423835+00:00",
-    "updated_at": "2026-11-23T22:13:55-05:00",
-    "title": "Information System Security Engineer ",
-    "company": "accenturefederalservices",
-    "alerted": true
-  },
-  "4726020006": {
-    "first_seen": "2026-11-26T23:59:46.430438+00:00",
-    "updated_at": "2026-11-30T15:20:39-05:00",
-    "title": "Personnel Security Analyst",
-    "company": "accenturefederalservices",
-    "alerted": true
-  },
-  "4719910006": {
-    "first_seen": "2026-11-27T08:02:37.567536+00:00",
-    "updated_at": "2026-11-30T18:27:49-05:00",
-    "title": "Information Systems Security Engineer (ISSE)",
-    "company": "accenturefederalservices",
-    "alerted": true
+    "2026-12-04": 3
   },
   "4982193008": {
     "first_seen": "2026-11-27T18:09:45.196173+00:00",
@@ -302,5 +281,26 @@
     "title": "3D Print Optimization Engineer - June 2027 New Grads",
     "company": "formlabs",
     "alerted": false
+  },
+  "4688933006": {
+    "first_seen": "2026-12-04T09:13:43.464795+00:00",
+    "updated_at": "2026-11-23T22:13:55-05:00",
+    "title": "Information System Security Engineer ",
+    "company": "accenturefederalservices",
+    "alerted": true
+  },
+  "4719910006": {
+    "first_seen": "2026-12-04T09:13:43.465254+00:00",
+    "updated_at": "2026-11-30T18:27:49-05:00",
+    "title": "Information Systems Security Engineer (ISSE)",
+    "company": "accenturefederalservices",
+    "alerted": true
+  },
+  "4726020006": {
+    "first_seen": "2026-12-04T09:13:43.471223+00:00",
+    "updated_at": "2026-11-30T15:20:39-05:00",
+    "title": "Personnel Security Analyst",
+    "company": "accenturefederalservices",
+    "alerted": true
   }
 }
