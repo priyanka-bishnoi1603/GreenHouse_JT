@@ -1,41 +1,6 @@
 {
   "__daily_alerts__": {
-    "2026-12-05": 7
-  },
-  "8032052003": {
-    "first_seen": "2026-11-28T17:31:21.632739+00:00",
-    "updated_at": "2026-10-29T13:04:10-04:00",
-    "title": "Threat Researcher",
-    "company": "abnormalsecurity",
-    "alerted": true
-  },
-  "4690064006": {
-    "first_seen": "2026-11-28T17:31:25.114164+00:00",
-    "updated_at": "2026-11-23T22:13:55-05:00",
-    "title": "Cybersecurity Engineer",
-    "company": "accenturefederalservices",
-    "alerted": true
-  },
-  "4728513005": {
-    "first_seen": "2026-11-28T17:31:25.707172+00:00",
-    "updated_at": "2026-10-20T12:21:38-04:00",
-    "title": "Application Security Engineer",
-    "company": "gleanwork",
-    "alerted": true
-  },
-  "8233889": {
-    "first_seen": "2026-11-28T17:31:27.180014+00:00",
-    "updated_at": "2026-11-19T12:12:27-05:00",
-    "title": "Offensive Security Engineer",
-    "company": "stripe",
-    "alerted": true
-  },
-  "8843577002": {
-    "first_seen": "2026-11-28T22:56:24.833120+00:00",
-    "updated_at": "2026-12-04T04:21:30-05:00",
-    "title": "Product Design New Grad (2027 Start)",
-    "company": "databricks",
-    "alerted": true
+    "2026-12-05": 11
   },
   "7832743003": {
     "first_seen": "2026-11-29T03:30:21.845467+00:00",
@@ -301,6 +266,34 @@
     "updated_at": "2026-12-01T19:50:19-05:00",
     "title": "Security Operations Analyst",
     "company": "gusto",
+    "alerted": true
+  },
+  "4690064006": {
+    "first_seen": "2026-12-05T23:28:11.264131+00:00",
+    "updated_at": "2026-11-23T22:13:55-05:00",
+    "title": "Cybersecurity Engineer",
+    "company": "accenturefederalservices",
+    "alerted": true
+  },
+  "4728513005": {
+    "first_seen": "2026-12-05T23:28:11.681979+00:00",
+    "updated_at": "2026-10-20T12:21:38-04:00",
+    "title": "Application Security Engineer",
+    "company": "gleanwork",
+    "alerted": true
+  },
+  "8843577002": {
+    "first_seen": "2026-12-05T23:28:11.987973+00:00",
+    "updated_at": "2026-12-04T04:21:30-05:00",
+    "title": "Product Design New Grad (2027 Start)",
+    "company": "databricks",
+    "alerted": true
+  },
+  "8233889": {
+    "first_seen": "2026-12-05T23:28:12.577297+00:00",
+    "updated_at": "2026-11-19T12:12:27-05:00",
+    "title": "Offensive Security Engineer",
+    "company": "stripe",
     "alerted": true
   }
 }
