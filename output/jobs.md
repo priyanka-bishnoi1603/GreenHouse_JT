@@ -2,6 +2,27 @@
 _Filtered: USA/Remote · Cybersecurity & SOC roles only_
 
 
+## 📅 Run: 2026-12-05 00:55 UTC
+
+### 🆕 Offensive Hardware Security Engineer, Platform Security
+**anthropic** · Security
+📍 New York City, NY; San Francisco, CA; Seattle, WA &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/anthropic/jobs/5501536008)
+🕐 Updated: `2026-12-04T18:59:45-05:00` &nbsp;|&nbsp; ID: `5501536008`
+
+---
+### 🆕 Security Engineer, Detection & Response
+**anthropic** · Security
+📍 San Francisco, CA | New York City, NY | Seattle, WA; Washington, DC &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/anthropic/jobs/4982193008)
+🕐 Updated: `2026-12-01T13:29:50-05:00` &nbsp;|&nbsp; ID: `4982193008`
+
+---
+### 🔄 Security Operations Analyst - West Coast/Mountain Shift 
+**huntress** · Security Analysis
+📍 Remote US &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/huntress/jobs/7743188003)
+🕐 Updated: `2026-12-04T14:53:00-05:00` &nbsp;|&nbsp; ID: `7743188003`
+
+---
+
 ## 📅 Run: 2026-12-04 18:01 UTC
 
 ### 🔄 Product Design New Grad (2027 Start)
