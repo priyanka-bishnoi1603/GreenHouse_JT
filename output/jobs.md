@@ -2,6 +2,21 @@
 _Filtered: USA/Remote · Cybersecurity & SOC roles only_
 
 
+## 📅 Run: 2026-12-08 02:35 UTC
+
+### 🆕 Platform Security Engineering — Robotics Security Researcher
+**anthropic** · Security
+📍 San Francisco, CA; Seattle, WA &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/anthropic/jobs/5502405008)
+🕐 Updated: `2026-12-07T15:56:56-05:00` &nbsp;|&nbsp; ID: `5502405008`
+
+---
+### 🆕 Intermediate Security Engineer, Security Incident Response Team (SIRT)
+**gitlab** · Security Operations
+📍 Remote, United States &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/gitlab/jobs/8950027002)
+🕐 Updated: `2026-11-23T13:15:55-05:00` &nbsp;|&nbsp; ID: `8950027002`
+
+---
+
 ## 📅 Run: 2026-12-05 23:28 UTC
 
 ### 🆕 Cybersecurity Engineer

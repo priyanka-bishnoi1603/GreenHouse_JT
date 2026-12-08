@@ -1,13 +1,6 @@
 {
   "__daily_alerts__": {
-    "2026-12-05": 11
-  },
-  "8950027002": {
-    "first_seen": "2026-12-01T01:56:53.293407+00:00",
-    "updated_at": "2026-11-23T13:15:55-05:00",
-    "title": "Intermediate Security Engineer, Security Incident Response Team (SIRT)",
-    "company": "gitlab",
-    "alerted": true
+    "2026-12-08": 2
   },
   "8963033002": {
     "first_seen": "2026-12-01T18:44:15.948249+00:00",
@@ -287,6 +280,20 @@
     "updated_at": "2026-11-19T12:12:27-05:00",
     "title": "Offensive Security Engineer",
     "company": "stripe",
+    "alerted": true
+  },
+  "5502405008": {
+    "first_seen": "2026-12-08T02:35:25.337784+00:00",
+    "updated_at": "2026-12-07T15:56:56-05:00",
+    "title": "Platform Security Engineering \u2014 Robotics Security Researcher",
+    "company": "anthropic",
+    "alerted": true
+  },
+  "8950027002": {
+    "first_seen": "2026-12-08T02:35:26.213489+00:00",
+    "updated_at": "2026-11-23T13:15:55-05:00",
+    "title": "Intermediate Security Engineer, Security Incident Response Team (SIRT)",
+    "company": "gitlab",
     "alerted": true
   }
 }
