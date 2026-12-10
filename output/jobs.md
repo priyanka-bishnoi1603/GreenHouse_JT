@@ -2,6 +2,15 @@
 _Filtered: USA/Remote · Cybersecurity & SOC roles only_
 
 
+## 📅 Run: 2026-12-10 17:04 UTC
+
+### 🆕 Security Analyst
+**accenturefederalservices** · 56219060 - AFS Cyber Strategy Risk and Architecture
+📍 Herndon, VA &nbsp;|&nbsp; 🔗 [Apply Here](https://boards.greenhouse.io/accenturefederalservices/jobs/4707359006?gh_jid=4707359006)
+🕐 Updated: `2026-11-25T09:29:08-05:00` &nbsp;|&nbsp; ID: `4707359006`
+
+---
+
 ## 📅 Run: 2026-12-10 02:16 UTC
 
 ### 🆕 Cloud Security Specialist

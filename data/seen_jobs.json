@@ -1,6 +1,6 @@
 {
   "__daily_alerts__": {
-    "2026-12-10": 4
+    "2026-12-10": 5
   },
   "8176398": {
     "first_seen": "2026-12-03T17:23:56.174365+00:00",
@@ -295,5 +295,12 @@
     "title": "Security Engineer, Product Security",
     "company": "flexport",
     "alerted": false
+  },
+  "4707359006": {
+    "first_seen": "2026-12-10T17:04:32.074696+00:00",
+    "updated_at": "2026-11-25T09:29:08-05:00",
+    "title": "Security Analyst",
+    "company": "accenturefederalservices",
+    "alerted": true
   }
 }
