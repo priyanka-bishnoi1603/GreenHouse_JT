@@ -2,6 +2,45 @@
 _Filtered: USA/Remote · Cybersecurity & SOC roles only_
 
 
+## 📅 Run: 2026-12-10 02:16 UTC
+
+### 🆕 Cloud Security Specialist
+**accenturefederalservices** · 60038769 - AFS Secure Digital Core
+📍 Washington, DC &nbsp;|&nbsp; 🔗 [Apply Here](https://boards.greenhouse.io/accenturefederalservices/jobs/4726812006?gh_jid=4726812006)
+🕐 Updated: `2026-12-02T11:38:28-05:00` &nbsp;|&nbsp; ID: `4726812006`
+
+---
+### 🆕 Autonomous Systems Security Engineer
+**anthropic** · Security
+📍 Remote-Friendly (Travel Required) | San Francisco, CA &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/anthropic/jobs/5462972008)
+🕐 Updated: `2026-12-01T13:29:50-05:00` &nbsp;|&nbsp; ID: `5462972008`
+
+---
+### 🆕 Security Engineer, RF and Technical Surveillance Countermeasures
+**anthropic** · Security
+📍 Remote-Friendly (Travel Required) | San Francisco, CA &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/anthropic/jobs/5476579008)
+🕐 Updated: `2026-12-01T13:29:50-05:00` &nbsp;|&nbsp; ID: `5476579008`
+
+---
+### 🆕 Security Engineer, Product Security
+**flexport** · Engineering, Security
+📍 U.S. Remote &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/flexport/jobs/8375181)
+🕐 Updated: `2026-12-01T18:41:37-05:00` &nbsp;|&nbsp; ID: `8375181`
+
+---
+### 🔄 Cloud Security Intern
+**tanium** · Engineering - Shared Services
+📍 Durham, NC (Hybrid) &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/tanium/jobs/8176398)
+🕐 Updated: `2026-12-09T10:16:44-05:00` &nbsp;|&nbsp; ID: `8176398`
+
+---
+### 🔄 Cybersecurity Engineer
+**accenturefederalservices** · 56219060 - AFS Cyber Strategy Risk and Architecture
+📍 San Diego, CA &nbsp;|&nbsp; 🔗 [Apply Here](https://boards.greenhouse.io/accenturefederalservices/jobs/4690064006?gh_jid=4690064006)
+🕐 Updated: `2026-12-09T15:54:16-05:00` &nbsp;|&nbsp; ID: `4690064006`
+
+---
+
 ## 📅 Run: 2026-12-09 00:20 UTC
 
 ### 🆕 AI Security Engineer
