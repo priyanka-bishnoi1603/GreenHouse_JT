@@ -2,6 +2,87 @@
 _Filtered: USA/Remote · Cybersecurity & SOC roles only_
 
 
+## 📅 Run: 2026-12-11 08:31 UTC
+
+### 🆕 Cloud Security Intern
+**tanium** · Engineering - Shared Services
+📍 Durham, NC (Hybrid) &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/tanium/jobs/8176398)
+🕐 Updated: `2026-12-09T10:16:44-05:00` &nbsp;|&nbsp; ID: `8176398`
+
+---
+### 🆕 Security Engineer
+**tanium** · Engineering - Cloud Operations
+📍 Remote, US &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/tanium/jobs/8335066)
+🕐 Updated: `2026-12-02T19:22:10-05:00` &nbsp;|&nbsp; ID: `8335066`
+
+---
+### 🆕 Security Operations Analyst - West Coast/Mountain Shift 
+**huntress** · Security Analysis
+📍 Remote US &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/huntress/jobs/7743188003)
+🕐 Updated: `2026-12-04T14:53:00-05:00` &nbsp;|&nbsp; ID: `7743188003`
+
+---
+### 🆕 Cloud Security Engineer Mid
+**accenturefederalservices** · 60038769 - AFS Secure Digital Core
+📍 Leesburg, VA &nbsp;|&nbsp; 🔗 [Apply Here](https://boards.greenhouse.io/accenturefederalservices/jobs/4721880006?gh_jid=4721880006)
+🕐 Updated: `2026-11-23T22:13:55-05:00` &nbsp;|&nbsp; ID: `4721880006`
+
+---
+### 🆕 IAM Engineer
+**accenturefederalservices** · 60035741 - AFS Identity and Trust
+📍 Washington, DC &nbsp;|&nbsp; 🔗 [Apply Here](https://boards.greenhouse.io/accenturefederalservices/jobs/4691258006?gh_jid=4691258006)
+🕐 Updated: `2026-11-23T22:13:55-05:00` &nbsp;|&nbsp; ID: `4691258006`
+
+---
+### 🆕 Security Engineer (Cross-Functional) - SME
+**accenturefederalservices** · 60003782 - AFS Emerging Tech Security
+📍 Chantilly, VA &nbsp;|&nbsp; 🔗 [Apply Here](https://boards.greenhouse.io/accenturefederalservices/jobs/4724033006?gh_jid=4724033006)
+🕐 Updated: `2026-11-23T22:13:55-05:00` &nbsp;|&nbsp; ID: `4724033006`
+
+---
+### 🆕 Cloud Security Engineer
+**stripe** · 8614 Office of the CISO & Partnership
+📍 Seattle &nbsp;|&nbsp; 🔗 [Apply Here](https://stripe.com/jobs/search?gh_jid=7867389)
+🕐 Updated: `2026-11-19T12:12:20-05:00` &nbsp;|&nbsp; ID: `7867389`
+
+---
+### 🆕 Security Engineer Intern
+**coinbase** · Internships & Emerging Talent Positions
+📍 Hybrid - New York, NY &nbsp;|&nbsp; 🔗 [Apply Here](https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869)
+🕐 Updated: `2026-11-25T16:43:19-05:00` &nbsp;|&nbsp; ID: `8415869`
+
+---
+### 🆕 Application Security Engineer
+**intercom** · Engineering
+📍 Chicago, Illinois &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/intercom/jobs/8371261)
+🕐 Updated: `2026-11-20T16:16:39-05:00` &nbsp;|&nbsp; ID: `8371261`
+
+---
+### 🆕 3D Print Optimization Engineer - June 2027 New Grads
+**formlabs** · Materials Engineering
+📍 Boston, MA &nbsp;|&nbsp; 🔗 [Apply Here](https://careers.formlabs.com/job/8331440/apply/?gh_jid=8331440)
+🕐 Updated: `2026-12-01T14:51:42-05:00` &nbsp;|&nbsp; ID: `8331440`
+
+---
+### 🔄 Autonomous Systems Security Engineer
+**anthropic** · Security
+📍 Remote-Friendly (Travel Required) | San Francisco, CA &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/anthropic/jobs/5462972008)
+🕐 Updated: `2026-12-10T15:06:58-05:00` &nbsp;|&nbsp; ID: `5462972008`
+
+---
+### 🔄 Offensive Hardware Security Engineer, Platform Security
+**anthropic** · Security
+📍 New York City, NY; San Francisco, CA; Seattle, WA &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/anthropic/jobs/5501536008)
+🕐 Updated: `2026-12-10T15:06:58-05:00` &nbsp;|&nbsp; ID: `5501536008`
+
+---
+### 🔄 Security Operations Analyst
+**gusto** · Security
+📍 Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/gusto/jobs/8348189)
+🕐 Updated: `2026-12-10T12:45:18-05:00` &nbsp;|&nbsp; ID: `8348189`
+
+---
+
 ## 📅 Run: 2026-12-10 17:04 UTC
 
 ### 🆕 Security Analyst

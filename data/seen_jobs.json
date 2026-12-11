@@ -1,90 +1,6 @@
 {
   "__daily_alerts__": {
-    "2026-12-10": 5
-  },
-  "8176398": {
-    "first_seen": "2026-12-03T17:23:56.174365+00:00",
-    "updated_at": "2026-12-09T10:16:44-05:00",
-    "title": "Cloud Security Intern",
-    "company": "tanium",
-    "alerted": true
-  },
-  "8335066": {
-    "first_seen": "2026-12-03T17:23:56.175631+00:00",
-    "updated_at": "2026-12-02T19:22:10-05:00",
-    "title": "Security Engineer",
-    "company": "tanium",
-    "alerted": true
-  },
-  "7743188003": {
-    "first_seen": "2026-12-03T17:23:56.667854+00:00",
-    "updated_at": "2026-12-04T14:53:00-05:00",
-    "title": "Security Operations Analyst - West Coast/Mountain Shift ",
-    "company": "huntress",
-    "alerted": true
-  },
-  "4721880006": {
-    "first_seen": "2026-12-03T17:23:58.929072+00:00",
-    "updated_at": "2026-11-23T22:13:55-05:00",
-    "title": "Cloud Security Engineer Mid",
-    "company": "accenturefederalservices",
-    "alerted": true
-  },
-  "4691258006": {
-    "first_seen": "2026-12-03T17:23:58.937885+00:00",
-    "updated_at": "2026-11-23T22:13:55-05:00",
-    "title": "IAM Engineer",
-    "company": "accenturefederalservices",
-    "alerted": true
-  },
-  "5316565008": {
-    "first_seen": "2026-12-03T17:23:59.359331+00:00",
-    "updated_at": "2026-12-02T17:50:25-05:00",
-    "title": "Offensive Hardware Security Engineer, Platform Security",
-    "company": "anthropic",
-    "alerted": true
-  },
-  "5418977008": {
-    "first_seen": "2026-12-03T17:23:59.364764+00:00",
-    "updated_at": "2026-12-01T13:29:50-05:00",
-    "title": "Security Engineer, Offensive Security",
-    "company": "anthropic",
-    "alerted": true
-  },
-  "7867389": {
-    "first_seen": "2026-12-03T17:24:00.680849+00:00",
-    "updated_at": "2026-11-19T12:12:20-05:00",
-    "title": "Cloud Security Engineer",
-    "company": "stripe",
-    "alerted": true
-  },
-  "8415869": {
-    "first_seen": "2026-12-03T17:24:00.844519+00:00",
-    "updated_at": "2026-11-25T16:43:19-05:00",
-    "title": "Security Engineer Intern",
-    "company": "coinbase",
-    "alerted": true
-  },
-  "8371261": {
-    "first_seen": "2026-12-03T17:24:05.394848+00:00",
-    "updated_at": "2026-11-20T16:16:39-05:00",
-    "title": "Application Security Engineer",
-    "company": "intercom",
-    "alerted": true
-  },
-  "8331440": {
-    "first_seen": "2026-12-03T17:24:05.902757+00:00",
-    "updated_at": "2026-12-01T14:51:42-05:00",
-    "title": "3D Print Optimization Engineer - June 2027 New Grads",
-    "company": "formlabs",
-    "alerted": true
-  },
-  "8331442": {
-    "first_seen": "2026-12-03T17:24:05.902932+00:00",
-    "updated_at": "2026-12-01T14:51:58-05:00",
-    "title": "3D Print Optimization Engineer - June 2027 New Grads",
-    "company": "formlabs",
-    "alerted": false
+    "2026-12-11": 10
   },
   "4688933006": {
     "first_seen": "2026-12-04T09:13:43.464795+00:00",
@@ -109,7 +25,7 @@
   },
   "5501536008": {
     "first_seen": "2026-12-05T00:55:30.452992+00:00",
-    "updated_at": "2026-12-04T18:59:45-05:00",
+    "updated_at": "2026-12-10T15:06:58-05:00",
     "title": "Offensive Hardware Security Engineer, Platform Security",
     "company": "anthropic",
     "alerted": true
@@ -158,7 +74,7 @@
   },
   "8348189": {
     "first_seen": "2026-12-05T17:31:07.422679+00:00",
-    "updated_at": "2026-12-01T19:50:19-05:00",
+    "updated_at": "2026-12-10T12:45:18-05:00",
     "title": "Security Operations Analyst",
     "company": "gusto",
     "alerted": true
@@ -270,7 +186,7 @@
   },
   "5462972008": {
     "first_seen": "2026-12-10T02:16:43.873107+00:00",
-    "updated_at": "2026-12-01T13:29:50-05:00",
+    "updated_at": "2026-12-10T15:06:58-05:00",
     "title": "Autonomous Systems Security Engineer",
     "company": "anthropic",
     "alerted": true
@@ -302,5 +218,82 @@
     "title": "Security Analyst",
     "company": "accenturefederalservices",
     "alerted": true
+  },
+  "8176398": {
+    "first_seen": "2026-12-11T08:30:56.735741+00:00",
+    "updated_at": "2026-12-09T10:16:44-05:00",
+    "title": "Cloud Security Intern",
+    "company": "tanium",
+    "alerted": true
+  },
+  "8335066": {
+    "first_seen": "2026-12-11T08:30:56.737440+00:00",
+    "updated_at": "2026-12-02T19:22:10-05:00",
+    "title": "Security Engineer",
+    "company": "tanium",
+    "alerted": true
+  },
+  "7743188003": {
+    "first_seen": "2026-12-11T08:30:57.239828+00:00",
+    "updated_at": "2026-12-04T14:53:00-05:00",
+    "title": "Security Operations Analyst - West Coast/Mountain Shift ",
+    "company": "huntress",
+    "alerted": true
+  },
+  "4721880006": {
+    "first_seen": "2026-12-11T08:30:59.154509+00:00",
+    "updated_at": "2026-11-23T22:13:55-05:00",
+    "title": "Cloud Security Engineer Mid",
+    "company": "accenturefederalservices",
+    "alerted": true
+  },
+  "4691258006": {
+    "first_seen": "2026-12-11T08:30:59.164195+00:00",
+    "updated_at": "2026-11-23T22:13:55-05:00",
+    "title": "IAM Engineer",
+    "company": "accenturefederalservices",
+    "alerted": true
+  },
+  "4724033006": {
+    "first_seen": "2026-12-11T08:30:59.177842+00:00",
+    "updated_at": "2026-11-23T22:13:55-05:00",
+    "title": "Security Engineer (Cross-Functional) - SME",
+    "company": "accenturefederalservices",
+    "alerted": true
+  },
+  "7867389": {
+    "first_seen": "2026-12-11T08:31:00.816059+00:00",
+    "updated_at": "2026-11-19T12:12:20-05:00",
+    "title": "Cloud Security Engineer",
+    "company": "stripe",
+    "alerted": true
+  },
+  "8415869": {
+    "first_seen": "2026-12-11T08:31:00.958648+00:00",
+    "updated_at": "2026-11-25T16:43:19-05:00",
+    "title": "Security Engineer Intern",
+    "company": "coinbase",
+    "alerted": true
+  },
+  "8371261": {
+    "first_seen": "2026-12-11T08:31:04.673472+00:00",
+    "updated_at": "2026-11-20T16:16:39-05:00",
+    "title": "Application Security Engineer",
+    "company": "intercom",
+    "alerted": true
+  },
+  "8331440": {
+    "first_seen": "2026-12-11T08:31:05.105175+00:00",
+    "updated_at": "2026-12-01T14:51:42-05:00",
+    "title": "3D Print Optimization Engineer - June 2027 New Grads",
+    "company": "formlabs",
+    "alerted": true
+  },
+  "8331442": {
+    "first_seen": "2026-12-11T08:31:05.105324+00:00",
+    "updated_at": "2026-12-01T14:51:58-05:00",
+    "title": "3D Print Optimization Engineer - June 2027 New Grads",
+    "company": "formlabs",
+    "alerted": false
   }
 }
