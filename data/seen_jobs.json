@@ -1,13 +1,6 @@
 {
   "__daily_alerts__": {
-    "2026-12-12": 5
-  },
-  "8177619": {
-    "first_seen": "2026-12-05T08:44:40.298762+00:00",
-    "updated_at": "2026-10-30T11:06:11-04:00",
-    "title": "Threat Intelligence Platform Engineer",
-    "company": "coinbase",
-    "alerted": true
+    "2026-12-12": 6
   },
   "4720662006": {
     "first_seen": "2026-12-05T17:31:04.789276+00:00",
@@ -130,7 +123,7 @@
   },
   "8394654": {
     "first_seen": "2026-12-09T00:19:58.378971+00:00",
-    "updated_at": "2026-12-01T12:17:03-05:00",
+    "updated_at": "2026-12-12T04:46:40-05:00",
     "title": "Product Security Engineer, Offensive Security",
     "company": "coinbase",
     "alerted": true
@@ -235,7 +228,7 @@
   },
   "8415869": {
     "first_seen": "2026-12-11T08:31:00.958648+00:00",
-    "updated_at": "2026-11-25T16:43:19-05:00",
+    "updated_at": "2026-12-12T04:46:51-05:00",
     "title": "Security Engineer Intern",
     "company": "coinbase",
     "alerted": true
@@ -300,6 +293,13 @@
     "first_seen": "2026-12-12T01:54:28.334788+00:00",
     "updated_at": "2026-12-11T16:30:50-05:00",
     "title": "Security Engineer, Infrastructure",
+    "company": "coinbase",
+    "alerted": true
+  },
+  "8177619": {
+    "first_seen": "2026-12-12T16:24:30.451118+00:00",
+    "updated_at": "2026-10-30T11:06:11-04:00",
+    "title": "Threat Intelligence Platform Engineer",
     "company": "coinbase",
     "alerted": true
   }

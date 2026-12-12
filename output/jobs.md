@@ -2,6 +2,27 @@
 _Filtered: USA/Remote · Cybersecurity & SOC roles only_
 
 
+## 📅 Run: 2026-12-12 16:24 UTC
+
+### 🆕 Threat Intelligence Platform Engineer
+**coinbase** · Engineering - Security
+📍 Remote - USA &nbsp;|&nbsp; 🔗 [Apply Here](https://www.coinbase.com/careers/positions/8177619?gh_jid=8177619)
+🕐 Updated: `2026-10-30T11:06:11-04:00` &nbsp;|&nbsp; ID: `8177619`
+
+---
+### 🔄 Product Security Engineer, Offensive Security
+**coinbase** · Security & Privacy
+📍 Dallas, TX &nbsp;|&nbsp; 🔗 [Apply Here](https://www.coinbase.com/careers/positions/8394654?gh_jid=8394654)
+🕐 Updated: `2026-12-12T04:46:40-05:00` &nbsp;|&nbsp; ID: `8394654`
+
+---
+### 🔄 Security Engineer Intern
+**coinbase** · Internships & Emerging Talent Positions
+📍 Hybrid - New York, NY &nbsp;|&nbsp; 🔗 [Apply Here](https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869)
+🕐 Updated: `2026-12-12T04:46:51-05:00` &nbsp;|&nbsp; ID: `8415869`
+
+---
+
 ## 📅 Run: 2026-12-12 01:54 UTC
 
 ### 🆕  Information System Security Engineer
