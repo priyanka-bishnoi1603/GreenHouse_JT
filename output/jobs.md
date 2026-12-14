@@ -2,6 +2,15 @@
 _Filtered: USA/Remote · Cybersecurity & SOC roles only_
 
 
+## 📅 Run: 2026-12-14 10:05 UTC
+
+### 🔄 Application Security Engineer
+**intercom** · Engineering
+📍 Chicago, Illinois &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/intercom/jobs/8371261)
+🕐 Updated: `2026-12-14T04:33:15-05:00` &nbsp;|&nbsp; ID: `8371261`
+
+---
+
 ## 📅 Run: 2026-12-13 06:32 UTC
 
 ### 🆕 Application Security Engineer
