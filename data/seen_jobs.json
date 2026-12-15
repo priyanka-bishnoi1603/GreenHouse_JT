@@ -1,24 +1,10 @@
 {
   "__daily_alerts__": {
-    "2026-12-13": 8
-  },
-  "5502405008": {
-    "first_seen": "2026-12-08T02:35:25.337784+00:00",
-    "updated_at": "2026-12-07T15:56:56-05:00",
-    "title": "Platform Security Engineering \u2014 Robotics Security Researcher",
-    "company": "anthropic",
-    "alerted": true
-  },
-  "8950027002": {
-    "first_seen": "2026-12-08T02:35:26.213489+00:00",
-    "updated_at": "2026-11-23T13:15:55-05:00",
-    "title": "Intermediate Security Engineer, Security Incident Response Team (SIRT)",
-    "company": "gitlab",
-    "alerted": true
+    "2026-12-15": 1
   },
   "8963033002": {
     "first_seen": "2026-12-09T00:19:54.472069+00:00",
-    "updated_at": "2026-12-08T15:28:34-05:00",
+    "updated_at": "2026-12-14T10:36:46-05:00",
     "title": "AI Security Engineer",
     "company": "veracode",
     "alerted": true
@@ -32,21 +18,21 @@
   },
   "4728481006": {
     "first_seen": "2026-12-09T00:19:56.775286+00:00",
-    "updated_at": "2026-11-23T22:13:55-05:00",
+    "updated_at": "2026-12-14T09:24:44-05:00",
     "title": "Cloud Security Engineer",
     "company": "accenturefederalservices",
     "alerted": true
   },
   "4721038006": {
     "first_seen": "2026-12-09T00:19:56.778078+00:00",
-    "updated_at": "2026-11-23T22:13:55-05:00",
+    "updated_at": "2026-12-14T09:24:44-05:00",
     "title": "Cyber Incident Response Analyst",
     "company": "accenturefederalservices",
     "alerted": true
   },
   "4725690006": {
     "first_seen": "2026-12-09T00:19:56.778452+00:00",
-    "updated_at": "2026-11-23T22:13:55-05:00",
+    "updated_at": "2026-12-14T09:24:44-05:00",
     "title": "Cyber Threat Intelligence Analyst",
     "company": "accenturefederalservices",
     "alerted": true
@@ -74,7 +60,7 @@
   },
   "4726812006": {
     "first_seen": "2026-12-10T02:16:43.528292+00:00",
-    "updated_at": "2026-12-02T11:38:28-05:00",
+    "updated_at": "2026-12-14T09:24:44-05:00",
     "title": "Cloud Security Specialist",
     "company": "accenturefederalservices",
     "alerted": true
@@ -109,21 +95,21 @@
   },
   "4707359006": {
     "first_seen": "2026-12-10T17:04:32.074696+00:00",
-    "updated_at": "2026-11-25T09:29:08-05:00",
+    "updated_at": "2026-12-14T09:24:44-05:00",
     "title": "Security Analyst",
     "company": "accenturefederalservices",
     "alerted": true
   },
   "8176398": {
     "first_seen": "2026-12-11T08:30:56.735741+00:00",
-    "updated_at": "2026-12-09T10:16:44-05:00",
-    "title": "Cloud Security Intern",
+    "updated_at": "2026-12-14T15:53:03-05:00",
+    "title": "Security Engineering Intern",
     "company": "tanium",
     "alerted": true
   },
   "8335066": {
     "first_seen": "2026-12-11T08:30:56.737440+00:00",
-    "updated_at": "2026-12-02T19:22:10-05:00",
+    "updated_at": "2026-12-14T14:01:07-05:00",
     "title": "Security Engineer",
     "company": "tanium",
     "alerted": true
@@ -137,14 +123,14 @@
   },
   "4721880006": {
     "first_seen": "2026-12-11T08:30:59.154509+00:00",
-    "updated_at": "2026-11-23T22:13:55-05:00",
+    "updated_at": "2026-12-14T09:24:44-05:00",
     "title": "Cloud Security Engineer Mid",
     "company": "accenturefederalservices",
     "alerted": true
   },
   "4691258006": {
     "first_seen": "2026-12-11T08:30:59.164195+00:00",
-    "updated_at": "2026-11-23T22:13:55-05:00",
+    "updated_at": "2026-12-14T09:24:44-05:00",
     "title": "IAM Engineer",
     "company": "accenturefederalservices",
     "alerted": true
@@ -193,28 +179,28 @@
   },
   "4734610006": {
     "first_seen": "2026-12-12T01:54:26.095910+00:00",
-    "updated_at": "2026-12-11T17:07:41-05:00",
+    "updated_at": "2026-12-14T09:24:44-05:00",
     "title": " Information System Security Engineer",
     "company": "accenturefederalservices",
     "alerted": true
   },
   "4688933006": {
     "first_seen": "2026-12-12T01:54:26.095992+00:00",
-    "updated_at": "2026-11-23T22:13:55-05:00",
+    "updated_at": "2026-12-14T09:24:44-05:00",
     "title": "Information System Security Engineer ",
     "company": "accenturefederalservices",
     "alerted": false
   },
   "4719910006": {
     "first_seen": "2026-12-12T01:54:26.096610+00:00",
-    "updated_at": "2026-11-30T18:27:49-05:00",
+    "updated_at": "2026-12-14T09:24:44-05:00",
     "title": "Information Systems Security Engineer (ISSE)",
     "company": "accenturefederalservices",
     "alerted": true
   },
   "4726020006": {
     "first_seen": "2026-12-12T01:54:26.102578+00:00",
-    "updated_at": "2026-11-30T15:20:39-05:00",
+    "updated_at": "2026-12-14T09:24:44-05:00",
     "title": "Personnel Security Analyst",
     "company": "accenturefederalservices",
     "alerted": true
@@ -228,7 +214,7 @@
   },
   "8464961": {
     "first_seen": "2026-12-12T01:54:28.334788+00:00",
-    "updated_at": "2026-12-11T16:30:50-05:00",
+    "updated_at": "2026-12-14T10:59:03-05:00",
     "title": "Security Engineer, Infrastructure",
     "company": "coinbase",
     "alerted": true
@@ -242,35 +228,35 @@
   },
   "4720662006": {
     "first_seen": "2026-12-13T06:32:04.123911+00:00",
-    "updated_at": "2026-11-23T22:13:55-05:00",
+    "updated_at": "2026-12-14T09:24:44-05:00",
     "title": "Application Security Engineer",
     "company": "accenturefederalservices",
     "alerted": true
   },
   "4722595006": {
     "first_seen": "2026-12-13T06:32:04.123970+00:00",
-    "updated_at": "2026-11-23T22:13:55-05:00",
+    "updated_at": "2026-12-14T09:24:44-05:00",
     "title": "Application Security Engineer ",
     "company": "accenturefederalservices",
     "alerted": false
   },
   "4690064006": {
     "first_seen": "2026-12-13T06:32:04.129387+00:00",
-    "updated_at": "2026-12-09T15:54:16-05:00",
+    "updated_at": "2026-12-14T09:24:44-05:00",
     "title": "Cybersecurity Engineer",
     "company": "accenturefederalservices",
     "alerted": true
   },
   "4726144006": {
     "first_seen": "2026-12-13T06:32:04.129415+00:00",
-    "updated_at": "2026-11-23T22:13:55-05:00",
+    "updated_at": "2026-12-14T09:24:44-05:00",
     "title": "Cyber Security Engineer",
     "company": "accenturefederalservices",
     "alerted": true
   },
   "4720525006": {
     "first_seen": "2026-12-13T06:32:04.129480+00:00",
-    "updated_at": "2026-11-23T22:13:55-05:00",
+    "updated_at": "2026-12-14T09:24:44-05:00",
     "title": "Cyber Threat Intelligence Analyst",
     "company": "accenturefederalservices",
     "alerted": true
@@ -301,6 +287,13 @@
     "updated_at": "2026-12-10T12:45:18-05:00",
     "title": "Security Operations Analyst",
     "company": "gusto",
+    "alerted": true
+  },
+  "8950027002": {
+    "first_seen": "2026-12-15T07:37:54.286278+00:00",
+    "updated_at": "2026-11-23T13:15:55-05:00",
+    "title": "Intermediate Security Engineer, Security Incident Response Team (SIRT)",
+    "company": "gitlab",
     "alerted": true
   }
 }
