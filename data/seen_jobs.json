@@ -1,6 +1,6 @@
 {
   "__daily_alerts__": {
-    "2026-12-16": 8
+    "2026-12-16": 11
   },
   "4726812006": {
     "first_seen": "2026-12-10T02:16:43.528292+00:00",
@@ -81,7 +81,7 @@
   },
   "4724033006": {
     "first_seen": "2026-12-11T08:30:59.177842+00:00",
-    "updated_at": "2026-11-23T22:13:55-05:00",
+    "updated_at": "2026-12-14T09:24:44-05:00",
     "title": "Security Engineer (Cross-Functional) - SME",
     "company": "accenturefederalservices",
     "alerted": true
@@ -294,6 +294,27 @@
     "updated_at": "2026-12-12T04:46:40-05:00",
     "title": "Product Security Engineer, Offensive Security",
     "company": "coinbase",
+    "alerted": true
+  },
+  "4704329006": {
+    "first_seen": "2026-12-16T22:15:48.128750+00:00",
+    "updated_at": "2026-12-16T11:02:06-05:00",
+    "title": "Cybersecurity Incident Response Triage Analyst",
+    "company": "accenturefederalservices",
+    "alerted": true
+  },
+  "4735774006": {
+    "first_seen": "2026-12-16T22:15:48.148592+00:00",
+    "updated_at": "2026-12-15T15:44:00-05:00",
+    "title": "Security Engineer",
+    "company": "accenturefederalservices",
+    "alerted": true
+  },
+  "8490141": {
+    "first_seen": "2026-12-16T22:15:56.761735+00:00",
+    "updated_at": "2026-12-16T14:30:21-05:00",
+    "title": "Security Engineer, Product Security",
+    "company": "flexport",
     "alerted": true
   }
 }

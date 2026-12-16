@@ -2,6 +2,33 @@
 _Filtered: USA/Remote · Cybersecurity & SOC roles only_
 
 
+## 📅 Run: 2026-12-16 22:15 UTC
+
+### 🆕 Cybersecurity Incident Response Triage Analyst
+**accenturefederalservices** · 58283426 - AFS IT Security
+📍 Arlington, VA &nbsp;|&nbsp; 🔗 [Apply Here](https://boards.greenhouse.io/accenturefederalservices/jobs/4704329006?gh_jid=4704329006)
+🕐 Updated: `2026-12-16T11:02:06-05:00` &nbsp;|&nbsp; ID: `4704329006`
+
+---
+### 🆕 Security Engineer
+**accenturefederalservices** · 60024445 - AFS Cyber Mission
+📍 Colorado Springs, CO &nbsp;|&nbsp; 🔗 [Apply Here](https://boards.greenhouse.io/accenturefederalservices/jobs/4735774006?gh_jid=4735774006)
+🕐 Updated: `2026-12-15T15:44:00-05:00` &nbsp;|&nbsp; ID: `4735774006`
+
+---
+### 🆕 Security Engineer, Product Security
+**flexport** · Engineering, Security
+📍 Bellevue, Washington, United States &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/flexport/jobs/8490141)
+🕐 Updated: `2026-12-16T14:30:21-05:00` &nbsp;|&nbsp; ID: `8490141`
+
+---
+### 🔄 Security Engineer (Cross-Functional) - SME
+**accenturefederalservices** · 60003782 - AFS Emerging Tech Security
+📍 Chantilly, VA &nbsp;|&nbsp; 🔗 [Apply Here](https://boards.greenhouse.io/accenturefederalservices/jobs/4724033006?gh_jid=4724033006)
+🕐 Updated: `2026-12-14T09:24:44-05:00` &nbsp;|&nbsp; ID: `4724033006`
+
+---
+
 ## 📅 Run: 2026-12-16 03:12 UTC
 
 ### 🆕 AI Security Engineer
