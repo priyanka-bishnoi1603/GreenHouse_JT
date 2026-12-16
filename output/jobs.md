@@ -2,6 +2,75 @@
 _Filtered: USA/Remote · Cybersecurity & SOC roles only_
 
 
+## 📅 Run: 2026-12-16 03:12 UTC
+
+### 🆕 AI Security Engineer
+**veracode** · Research and Security
+📍 Burlington, MA OR US Remote &nbsp;|&nbsp; 🔗 [Apply Here](https://www.veracode.com/career/job?gh_jid=8963033002)
+🕐 Updated: `2026-12-15T09:37:45-05:00` &nbsp;|&nbsp; ID: `8963033002`
+
+---
+### 🆕 Threat Hunter
+**tanium** · Threat Hunters
+📍 Reston, VA (Hybrid) &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/tanium/jobs/8447860)
+🕐 Updated: `2026-12-08T17:17:24-05:00` &nbsp;|&nbsp; ID: `8447860`
+
+---
+### 🆕 Cloud Security Engineer
+**accenturefederalservices** · 60024449 - AFS Cyber Resilience and Defense
+📍 Chantilly, VA &nbsp;|&nbsp; 🔗 [Apply Here](https://boards.greenhouse.io/accenturefederalservices/jobs/4728481006?gh_jid=4728481006)
+🕐 Updated: `2026-12-14T09:24:44-05:00` &nbsp;|&nbsp; ID: `4728481006`
+
+---
+### 🆕 Cyber Incident Response Analyst
+**accenturefederalservices** · 60024449 - AFS Cyber Resilience and Defense
+📍 Leesburg, VA &nbsp;|&nbsp; 🔗 [Apply Here](https://boards.greenhouse.io/accenturefederalservices/jobs/4721038006?gh_jid=4721038006)
+🕐 Updated: `2026-12-14T09:24:44-05:00` &nbsp;|&nbsp; ID: `4721038006`
+
+---
+### 🆕 Cyber Threat Intelligence Analyst
+**accenturefederalservices** · 60024449 - AFS Cyber Resilience and Defense
+📍 Lorton, VA &nbsp;|&nbsp; 🔗 [Apply Here](https://boards.greenhouse.io/accenturefederalservices/jobs/4725690006?gh_jid=4725690006)
+🕐 Updated: `2026-12-14T09:24:44-05:00` &nbsp;|&nbsp; ID: `4725690006`
+
+---
+### 🆕 Information System Security Engineer (ISSE) 
+**accenturefederalservices** · 60024445 - AFS Cyber Mission
+📍 Eglin AFB, FL &nbsp;|&nbsp; 🔗 [Apply Here](https://boards.greenhouse.io/accenturefederalservices/jobs/4735683006?gh_jid=4735683006)
+🕐 Updated: `2026-12-15T12:09:57-05:00` &nbsp;|&nbsp; ID: `4735683006`
+
+---
+### 🆕 Platform Security Engineer
+**gleanwork** · Engineering
+📍 Remote - US &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/gleanwork/jobs/4728507005)
+🕐 Updated: `2026-10-29T03:25:45-04:00` &nbsp;|&nbsp; ID: `4728507005`
+
+---
+### 🆕 Product Security Engineer, Offensive Security
+**coinbase** · Security & Privacy
+📍 Dallas, TX &nbsp;|&nbsp; 🔗 [Apply Here](https://www.coinbase.com/careers/positions/8394654?gh_jid=8394654)
+🕐 Updated: `2026-12-12T04:46:40-05:00` &nbsp;|&nbsp; ID: `8394654`
+
+---
+### 🔄 Cloud Security Engineer
+**stripe** · 8614 Office of the CISO & Partnership
+📍 Seattle &nbsp;|&nbsp; 🔗 [Apply Here](https://stripe.com/jobs/search?gh_jid=7867389)
+🕐 Updated: `2026-12-15T17:31:43-05:00` &nbsp;|&nbsp; ID: `7867389`
+
+---
+### 🔄 Offensive Security Engineer
+**stripe** · 8611 Security Analytics
+📍 US - Remote &nbsp;|&nbsp; 🔗 [Apply Here](https://stripe.com/jobs/search?gh_jid=8233889)
+🕐 Updated: `2026-12-15T17:31:47-05:00` &nbsp;|&nbsp; ID: `8233889`
+
+---
+### 🔄 Senior Application Security Engineer
+**intercom** · Engineering
+📍 Chicago, Illinois &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/intercom/jobs/8371261)
+🕐 Updated: `2026-12-15T05:26:09-05:00` &nbsp;|&nbsp; ID: `8371261`
+
+---
+
 ## 📅 Run: 2026-12-15 07:38 UTC
 
 ### 🆕 Intermediate Security Engineer, Security Incident Response Team (SIRT)
