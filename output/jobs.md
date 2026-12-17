@@ -2,6 +2,15 @@
 _Filtered: USA/Remote · Cybersecurity & SOC roles only_
 
 
+## 📅 Run: 2026-12-17 08:53 UTC
+
+### 🔄 Threat Intelligence Platform Engineer
+**coinbase** · Engineering - Security
+📍 Remote - USA &nbsp;|&nbsp; 🔗 [Apply Here](https://www.coinbase.com/careers/positions/8177619?gh_jid=8177619)
+🕐 Updated: `2026-12-17T03:02:12-05:00` &nbsp;|&nbsp; ID: `8177619`
+
+---
+
 ## 📅 Run: 2026-12-17 02:39 UTC
 
 ### 🆕 Cloud Security Specialist
