@@ -1,41 +1,6 @@
 {
   "__daily_alerts__": {
-    "2026-12-16": 11
-  },
-  "4726812006": {
-    "first_seen": "2026-12-10T02:16:43.528292+00:00",
-    "updated_at": "2026-12-14T09:24:44-05:00",
-    "title": "Cloud Security Specialist",
-    "company": "accenturefederalservices",
-    "alerted": true
-  },
-  "5462972008": {
-    "first_seen": "2026-12-10T02:16:43.873107+00:00",
-    "updated_at": "2026-12-10T15:06:58-05:00",
-    "title": "Autonomous Systems Security Engineer",
-    "company": "anthropic",
-    "alerted": true
-  },
-  "5476579008": {
-    "first_seen": "2026-12-10T02:16:43.890385+00:00",
-    "updated_at": "2026-12-01T13:29:50-05:00",
-    "title": "Security Engineer, RF and Technical Surveillance Countermeasures",
-    "company": "anthropic",
-    "alerted": true
-  },
-  "8375181": {
-    "first_seen": "2026-12-10T02:16:48.388140+00:00",
-    "updated_at": "2026-12-01T18:41:37-05:00",
-    "title": "Security Engineer, Product Security",
-    "company": "flexport",
-    "alerted": true
-  },
-  "8375179": {
-    "first_seen": "2026-12-10T02:16:48.388212+00:00",
-    "updated_at": "2026-12-09T10:49:40-05:00",
-    "title": "Security Engineer, Product Security",
-    "company": "flexport",
-    "alerted": false
+    "2026-12-17": 2
   },
   "4707359006": {
     "first_seen": "2026-12-10T17:04:32.074696+00:00",
@@ -315,6 +280,20 @@
     "updated_at": "2026-12-16T14:30:21-05:00",
     "title": "Security Engineer, Product Security",
     "company": "flexport",
+    "alerted": true
+  },
+  "4726812006": {
+    "first_seen": "2026-12-17T02:39:10.961533+00:00",
+    "updated_at": "2026-12-14T09:24:44-05:00",
+    "title": "Cloud Security Specialist",
+    "company": "accenturefederalservices",
+    "alerted": true
+  },
+  "5462972008": {
+    "first_seen": "2026-12-17T02:39:11.387963+00:00",
+    "updated_at": "2026-12-10T15:06:58-05:00",
+    "title": "Autonomous Systems Security Engineer",
+    "company": "anthropic",
     "alerted": true
   }
 }
