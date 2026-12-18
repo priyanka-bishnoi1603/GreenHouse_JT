@@ -1,83 +1,6 @@
 {
   "__daily_alerts__": {
-    "2026-12-17": 3
-  },
-  "8176398": {
-    "first_seen": "2026-12-11T08:30:56.735741+00:00",
-    "updated_at": "2026-12-14T15:53:03-05:00",
-    "title": "Security Engineering Intern",
-    "company": "tanium",
-    "alerted": true
-  },
-  "8335066": {
-    "first_seen": "2026-12-11T08:30:56.737440+00:00",
-    "updated_at": "2026-12-14T14:01:07-05:00",
-    "title": "Security Engineer",
-    "company": "tanium",
-    "alerted": true
-  },
-  "7743188003": {
-    "first_seen": "2026-12-11T08:30:57.239828+00:00",
-    "updated_at": "2026-12-04T14:53:00-05:00",
-    "title": "Security Operations Analyst - West Coast/Mountain Shift ",
-    "company": "huntress",
-    "alerted": true
-  },
-  "4721880006": {
-    "first_seen": "2026-12-11T08:30:59.154509+00:00",
-    "updated_at": "2026-12-14T09:24:44-05:00",
-    "title": "Cloud Security Engineer Mid",
-    "company": "accenturefederalservices",
-    "alerted": true
-  },
-  "4691258006": {
-    "first_seen": "2026-12-11T08:30:59.164195+00:00",
-    "updated_at": "2026-12-14T09:24:44-05:00",
-    "title": "IAM Engineer",
-    "company": "accenturefederalservices",
-    "alerted": true
-  },
-  "4724033006": {
-    "first_seen": "2026-12-11T08:30:59.177842+00:00",
-    "updated_at": "2026-12-14T09:24:44-05:00",
-    "title": "Security Engineer (Cross-Functional) - SME",
-    "company": "accenturefederalservices",
-    "alerted": true
-  },
-  "7867389": {
-    "first_seen": "2026-12-11T08:31:00.816059+00:00",
-    "updated_at": "2026-12-15T17:31:43-05:00",
-    "title": "Cloud Security Engineer",
-    "company": "stripe",
-    "alerted": true
-  },
-  "8415869": {
-    "first_seen": "2026-12-11T08:31:00.958648+00:00",
-    "updated_at": "2026-12-12T04:46:51-05:00",
-    "title": "Security Engineer Intern",
-    "company": "coinbase",
-    "alerted": true
-  },
-  "8371261": {
-    "first_seen": "2026-12-11T08:31:04.673472+00:00",
-    "updated_at": "2026-12-15T05:26:09-05:00",
-    "title": "Senior Application Security Engineer",
-    "company": "intercom",
-    "alerted": true
-  },
-  "8331440": {
-    "first_seen": "2026-12-11T08:31:05.105175+00:00",
-    "updated_at": "2026-12-01T14:51:42-05:00",
-    "title": "3D Print Optimization Engineer - June 2027 New Grads",
-    "company": "formlabs",
-    "alerted": true
-  },
-  "8331442": {
-    "first_seen": "2026-12-11T08:31:05.105324+00:00",
-    "updated_at": "2026-12-01T14:51:58-05:00",
-    "title": "3D Print Optimization Engineer - June 2027 New Grads",
-    "company": "formlabs",
-    "alerted": false
+    "2026-12-18": 8
   },
   "4734610006": {
     "first_seen": "2026-12-12T01:54:26.095910+00:00",
@@ -295,5 +218,68 @@
     "title": "Security Analyst",
     "company": "accenturefederalservices",
     "alerted": true
+  },
+  "8335066": {
+    "first_seen": "2026-12-18T08:48:03.801785+00:00",
+    "updated_at": "2026-12-14T14:01:07-05:00",
+    "title": "Security Engineer",
+    "company": "tanium",
+    "alerted": true
+  },
+  "8176398": {
+    "first_seen": "2026-12-18T08:48:03.801848+00:00",
+    "updated_at": "2026-12-14T15:53:03-05:00",
+    "title": "Security Engineering Intern",
+    "company": "tanium",
+    "alerted": true
+  },
+  "4721880006": {
+    "first_seen": "2026-12-18T08:48:05.872993+00:00",
+    "updated_at": "2026-12-14T09:24:44-05:00",
+    "title": "Cloud Security Engineer Mid",
+    "company": "accenturefederalservices",
+    "alerted": true
+  },
+  "4691258006": {
+    "first_seen": "2026-12-18T08:48:05.880076+00:00",
+    "updated_at": "2026-12-14T09:24:44-05:00",
+    "title": "IAM Engineer",
+    "company": "accenturefederalservices",
+    "alerted": true
+  },
+  "4724033006": {
+    "first_seen": "2026-12-18T08:48:05.890179+00:00",
+    "updated_at": "2026-12-14T09:24:44-05:00",
+    "title": "Security Engineer (Cross-Functional) - SME",
+    "company": "accenturefederalservices",
+    "alerted": true
+  },
+  "7867389": {
+    "first_seen": "2026-12-18T08:48:07.340227+00:00",
+    "updated_at": "2026-12-15T17:31:43-05:00",
+    "title": "Cloud Security Engineer",
+    "company": "stripe",
+    "alerted": true
+  },
+  "8415869": {
+    "first_seen": "2026-12-18T08:48:07.516392+00:00",
+    "updated_at": "2026-12-12T04:46:51-05:00",
+    "title": "Security Engineer Intern",
+    "company": "coinbase",
+    "alerted": true
+  },
+  "8331442": {
+    "first_seen": "2026-12-18T08:48:11.179520+00:00",
+    "updated_at": "2026-12-01T14:51:58-05:00",
+    "title": "3D Print Optimization Engineer - June 2027 New Grads",
+    "company": "formlabs",
+    "alerted": true
+  },
+  "8331440": {
+    "first_seen": "2026-12-18T08:48:11.179614+00:00",
+    "updated_at": "2026-12-01T14:51:42-05:00",
+    "title": "3D Print Optimization Engineer - June 2027 New Grads",
+    "company": "formlabs",
+    "alerted": false
   }
 }

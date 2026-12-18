@@ -2,6 +2,57 @@
 _Filtered: USA/Remote · Cybersecurity & SOC roles only_
 
 
+## 📅 Run: 2026-12-18 08:48 UTC
+
+### 🆕 Security Engineer
+**tanium** · Engineering - Shared Services
+📍 Remote, US &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/tanium/jobs/8335066)
+🕐 Updated: `2026-12-14T14:01:07-05:00` &nbsp;|&nbsp; ID: `8335066`
+
+---
+### 🆕 Security Engineering Intern
+**tanium** · Engineering - Shared Services
+📍 Durham, NC (Hybrid) &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/tanium/jobs/8176398)
+🕐 Updated: `2026-12-14T15:53:03-05:00` &nbsp;|&nbsp; ID: `8176398`
+
+---
+### 🆕 Cloud Security Engineer Mid
+**accenturefederalservices** · 60038769 - AFS Secure Digital Core
+📍 Leesburg, VA &nbsp;|&nbsp; 🔗 [Apply Here](https://boards.greenhouse.io/accenturefederalservices/jobs/4721880006?gh_jid=4721880006)
+🕐 Updated: `2026-12-14T09:24:44-05:00` &nbsp;|&nbsp; ID: `4721880006`
+
+---
+### 🆕 IAM Engineer
+**accenturefederalservices** · 60035741 - AFS Identity and Trust
+📍 Washington, DC &nbsp;|&nbsp; 🔗 [Apply Here](https://boards.greenhouse.io/accenturefederalservices/jobs/4691258006?gh_jid=4691258006)
+🕐 Updated: `2026-12-14T09:24:44-05:00` &nbsp;|&nbsp; ID: `4691258006`
+
+---
+### 🆕 Security Engineer (Cross-Functional) - SME
+**accenturefederalservices** · 60003782 - AFS Emerging Tech Security
+📍 Chantilly, VA &nbsp;|&nbsp; 🔗 [Apply Here](https://boards.greenhouse.io/accenturefederalservices/jobs/4724033006?gh_jid=4724033006)
+🕐 Updated: `2026-12-14T09:24:44-05:00` &nbsp;|&nbsp; ID: `4724033006`
+
+---
+### 🆕 Cloud Security Engineer
+**stripe** · 8614 Office of the CISO & Partnership
+📍 Seattle &nbsp;|&nbsp; 🔗 [Apply Here](https://stripe.com/jobs/search?gh_jid=7867389)
+🕐 Updated: `2026-12-15T17:31:43-05:00` &nbsp;|&nbsp; ID: `7867389`
+
+---
+### 🆕 Security Engineer Intern
+**coinbase** · Internships & Emerging Talent Positions
+📍 Hybrid - New York, NY &nbsp;|&nbsp; 🔗 [Apply Here](https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869)
+🕐 Updated: `2026-12-12T04:46:51-05:00` &nbsp;|&nbsp; ID: `8415869`
+
+---
+### 🆕 3D Print Optimization Engineer - June 2027 New Grads
+**formlabs** · Materials Engineering
+📍 Somerville, MA &nbsp;|&nbsp; 🔗 [Apply Here](https://careers.formlabs.com/job/8331442/apply/?gh_jid=8331442)
+🕐 Updated: `2026-12-01T14:51:58-05:00` &nbsp;|&nbsp; ID: `8331442`
+
+---
+
 ## 📅 Run: 2026-12-17 19:58 UTC
 
 ### 🆕 Security Analyst
