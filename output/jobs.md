@@ -2,6 +2,21 @@
 _Filtered: USA/Remote · Cybersecurity & SOC roles only_
 
 
+## 📅 Run: 2026-12-18 23:41 UTC
+
+### 🆕 Infrastructure Security Engineer
+**upstart** · Engineering Department
+📍 United States | Remote &nbsp;|&nbsp; 🔗 [Apply Here](https://careers.upstart.com/jobs?gh_jid=8397860)
+🕐 Updated: `2026-12-18T17:38:42-05:00` &nbsp;|&nbsp; ID: `8397860`
+
+---
+### 🔄 Intermediate Security Engineer, Security Incident Response Team (SIRT)
+**gitlab** · Security Operations
+📍 Remote, United States &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/gitlab/jobs/8950027002)
+🕐 Updated: `2026-12-18T16:06:59-05:00` &nbsp;|&nbsp; ID: `8950027002`
+
+---
+
 ## 📅 Run: 2026-12-18 08:48 UTC
 
 ### 🆕 Security Engineer

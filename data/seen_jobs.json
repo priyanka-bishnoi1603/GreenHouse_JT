@@ -1,6 +1,6 @@
 {
   "__daily_alerts__": {
-    "2026-12-18": 8
+    "2026-12-18": 9
   },
   "4734610006": {
     "first_seen": "2026-12-12T01:54:26.095910+00:00",
@@ -116,7 +116,7 @@
   },
   "8950027002": {
     "first_seen": "2026-12-15T07:37:54.286278+00:00",
-    "updated_at": "2026-11-23T13:15:55-05:00",
+    "updated_at": "2026-12-18T16:06:59-05:00",
     "title": "Intermediate Security Engineer, Security Incident Response Team (SIRT)",
     "company": "gitlab",
     "alerted": true
@@ -281,5 +281,12 @@
     "title": "3D Print Optimization Engineer - June 2027 New Grads",
     "company": "formlabs",
     "alerted": false
+  },
+  "8397860": {
+    "first_seen": "2026-12-18T23:41:14.479452+00:00",
+    "updated_at": "2026-12-18T17:38:42-05:00",
+    "title": "Infrastructure Security Engineer",
+    "company": "upstart",
+    "alerted": true
   }
 }
