@@ -1,48 +1,6 @@
 {
   "__daily_alerts__": {
-    "2026-12-18": 9
-  },
-  "4734610006": {
-    "first_seen": "2026-12-12T01:54:26.095910+00:00",
-    "updated_at": "2026-12-14T09:24:44-05:00",
-    "title": " Information System Security Engineer",
-    "company": "accenturefederalservices",
-    "alerted": true
-  },
-  "4688933006": {
-    "first_seen": "2026-12-12T01:54:26.095992+00:00",
-    "updated_at": "2026-12-14T09:24:44-05:00",
-    "title": "Information System Security Engineer ",
-    "company": "accenturefederalservices",
-    "alerted": false
-  },
-  "4719910006": {
-    "first_seen": "2026-12-12T01:54:26.096610+00:00",
-    "updated_at": "2026-12-14T09:24:44-05:00",
-    "title": "Information Systems Security Engineer (ISSE)",
-    "company": "accenturefederalservices",
-    "alerted": true
-  },
-  "4726020006": {
-    "first_seen": "2026-12-12T01:54:26.102578+00:00",
-    "updated_at": "2026-12-14T09:24:44-05:00",
-    "title": "Personnel Security Analyst",
-    "company": "accenturefederalservices",
-    "alerted": true
-  },
-  "5501536008": {
-    "first_seen": "2026-12-12T01:54:26.585620+00:00",
-    "updated_at": "2026-12-10T15:06:58-05:00",
-    "title": "Offensive Hardware Security Engineer, Platform Security",
-    "company": "anthropic",
-    "alerted": true
-  },
-  "8464961": {
-    "first_seen": "2026-12-12T01:54:28.334788+00:00",
-    "updated_at": "2026-12-14T10:59:03-05:00",
-    "title": "Security Engineer, Infrastructure",
-    "company": "coinbase",
-    "alerted": true
+    "2026-12-19": 5
   },
   "8177619": {
     "first_seen": "2026-12-12T16:24:30.451118+00:00",
@@ -287,6 +245,48 @@
     "updated_at": "2026-12-18T17:38:42-05:00",
     "title": "Infrastructure Security Engineer",
     "company": "upstart",
+    "alerted": true
+  },
+  "4734610006": {
+    "first_seen": "2026-12-19T02:40:58.282825+00:00",
+    "updated_at": "2026-12-14T09:24:44-05:00",
+    "title": " Information System Security Engineer",
+    "company": "accenturefederalservices",
+    "alerted": true
+  },
+  "4688933006": {
+    "first_seen": "2026-12-19T02:40:58.282941+00:00",
+    "updated_at": "2026-12-14T09:24:44-05:00",
+    "title": "Information System Security Engineer ",
+    "company": "accenturefederalservices",
+    "alerted": false
+  },
+  "4719910006": {
+    "first_seen": "2026-12-19T02:40:58.283739+00:00",
+    "updated_at": "2026-12-14T09:24:44-05:00",
+    "title": "Information Systems Security Engineer (ISSE)",
+    "company": "accenturefederalservices",
+    "alerted": true
+  },
+  "4726020006": {
+    "first_seen": "2026-12-19T02:40:58.291884+00:00",
+    "updated_at": "2026-12-14T09:24:44-05:00",
+    "title": "Personnel Security Analyst",
+    "company": "accenturefederalservices",
+    "alerted": true
+  },
+  "5501536008": {
+    "first_seen": "2026-12-19T02:40:58.679832+00:00",
+    "updated_at": "2026-12-10T15:06:58-05:00",
+    "title": "Offensive Hardware Security Engineer, Platform Security",
+    "company": "anthropic",
+    "alerted": true
+  },
+  "8464961": {
+    "first_seen": "2026-12-19T02:40:59.996067+00:00",
+    "updated_at": "2026-12-14T10:59:03-05:00",
+    "title": "Security Engineer, Infrastructure",
+    "company": "coinbase",
     "alerted": true
   }
 }

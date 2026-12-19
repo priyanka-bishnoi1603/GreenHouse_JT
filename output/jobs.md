@@ -2,6 +2,39 @@
 _Filtered: USA/Remote · Cybersecurity & SOC roles only_
 
 
+## 📅 Run: 2026-12-19 02:41 UTC
+
+### 🆕  Information System Security Engineer
+**accenturefederalservices** · 56219060 - AFS Cyber Strategy Risk and Architecture
+📍 Herndon, VA &nbsp;|&nbsp; 🔗 [Apply Here](https://boards.greenhouse.io/accenturefederalservices/jobs/4734610006?gh_jid=4734610006)
+🕐 Updated: `2026-12-14T09:24:44-05:00` &nbsp;|&nbsp; ID: `4734610006`
+
+---
+### 🆕 Information Systems Security Engineer (ISSE)
+**accenturefederalservices** · 56219060 - AFS Cyber Strategy Risk and Architecture
+📍 Colorado Springs, CO &nbsp;|&nbsp; 🔗 [Apply Here](https://boards.greenhouse.io/accenturefederalservices/jobs/4719910006?gh_jid=4719910006)
+🕐 Updated: `2026-12-14T09:24:44-05:00` &nbsp;|&nbsp; ID: `4719910006`
+
+---
+### 🆕 Personnel Security Analyst
+**accenturefederalservices** · 58282650 - AFS Personnel Security
+📍 San Antonio, TX &nbsp;|&nbsp; 🔗 [Apply Here](https://boards.greenhouse.io/accenturefederalservices/jobs/4726020006?gh_jid=4726020006)
+🕐 Updated: `2026-12-14T09:24:44-05:00` &nbsp;|&nbsp; ID: `4726020006`
+
+---
+### 🆕 Offensive Hardware Security Engineer, Platform Security
+**anthropic** · Security
+📍 New York City, NY; San Francisco, CA; Seattle, WA &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/anthropic/jobs/5501536008)
+🕐 Updated: `2026-12-10T15:06:58-05:00` &nbsp;|&nbsp; ID: `5501536008`
+
+---
+### 🆕 Security Engineer, Infrastructure
+**coinbase** · Engineering - Security
+📍 Remote - USA &nbsp;|&nbsp; 🔗 [Apply Here](https://www.coinbase.com/careers/positions/8464961?gh_jid=8464961)
+🕐 Updated: `2026-12-14T10:59:03-05:00` &nbsp;|&nbsp; ID: `8464961`
+
+---
+
 ## 📅 Run: 2026-12-18 23:41 UTC
 
 ### 🆕 Infrastructure Security Engineer
