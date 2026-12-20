@@ -1,69 +1,6 @@
 {
   "__daily_alerts__": {
-    "2026-12-19": 6
-  },
-  "4720662006": {
-    "first_seen": "2026-12-13T06:32:04.123911+00:00",
-    "updated_at": "2026-12-14T09:24:44-05:00",
-    "title": "Application Security Engineer",
-    "company": "accenturefederalservices",
-    "alerted": true
-  },
-  "4722595006": {
-    "first_seen": "2026-12-13T06:32:04.123970+00:00",
-    "updated_at": "2026-12-14T09:24:44-05:00",
-    "title": "Application Security Engineer ",
-    "company": "accenturefederalservices",
-    "alerted": false
-  },
-  "4690064006": {
-    "first_seen": "2026-12-13T06:32:04.129387+00:00",
-    "updated_at": "2026-12-14T09:24:44-05:00",
-    "title": "Cybersecurity Engineer",
-    "company": "accenturefederalservices",
-    "alerted": true
-  },
-  "4726144006": {
-    "first_seen": "2026-12-13T06:32:04.129415+00:00",
-    "updated_at": "2026-12-14T09:24:44-05:00",
-    "title": "Cyber Security Engineer",
-    "company": "accenturefederalservices",
-    "alerted": true
-  },
-  "4720525006": {
-    "first_seen": "2026-12-13T06:32:04.129480+00:00",
-    "updated_at": "2026-12-14T09:24:44-05:00",
-    "title": "Cyber Threat Intelligence Analyst",
-    "company": "accenturefederalservices",
-    "alerted": true
-  },
-  "4728513005": {
-    "first_seen": "2026-12-13T06:32:04.698660+00:00",
-    "updated_at": "2026-10-20T12:21:38-04:00",
-    "title": "Application Security Engineer",
-    "company": "gleanwork",
-    "alerted": true
-  },
-  "8843577002": {
-    "first_seen": "2026-12-13T06:32:05.132387+00:00",
-    "updated_at": "2026-12-04T04:21:30-05:00",
-    "title": "Product Design New Grad (2027 Start)",
-    "company": "databricks",
-    "alerted": true
-  },
-  "8233889": {
-    "first_seen": "2026-12-13T06:32:06.021056+00:00",
-    "updated_at": "2026-12-15T17:31:47-05:00",
-    "title": "Offensive Security Engineer",
-    "company": "stripe",
-    "alerted": true
-  },
-  "8348189": {
-    "first_seen": "2026-12-13T06:32:07.521793+00:00",
-    "updated_at": "2026-12-10T12:45:18-05:00",
-    "title": "Security Operations Analyst",
-    "company": "gusto",
-    "alerted": true
+    "2026-12-20": 7
   },
   "8950027002": {
     "first_seen": "2026-12-15T07:37:54.286278+00:00",
@@ -287,6 +224,62 @@
     "updated_at": "2026-12-17T03:02:12-05:00",
     "title": "Threat Intelligence Platform Engineer",
     "company": "coinbase",
+    "alerted": true
+  },
+  "4720662006": {
+    "first_seen": "2026-12-20T11:02:02.618863+00:00",
+    "updated_at": "2026-12-14T09:24:44-05:00",
+    "title": "Application Security Engineer",
+    "company": "accenturefederalservices",
+    "alerted": true
+  },
+  "4722595006": {
+    "first_seen": "2026-12-20T11:02:02.618931+00:00",
+    "updated_at": "2026-12-14T09:24:44-05:00",
+    "title": "Application Security Engineer ",
+    "company": "accenturefederalservices",
+    "alerted": false
+  },
+  "4690064006": {
+    "first_seen": "2026-12-20T11:02:02.626035+00:00",
+    "updated_at": "2026-12-14T09:24:44-05:00",
+    "title": "Cybersecurity Engineer",
+    "company": "accenturefederalservices",
+    "alerted": true
+  },
+  "4726144006": {
+    "first_seen": "2026-12-20T11:02:02.626074+00:00",
+    "updated_at": "2026-12-14T09:24:44-05:00",
+    "title": "Cyber Security Engineer",
+    "company": "accenturefederalservices",
+    "alerted": true
+  },
+  "4720525006": {
+    "first_seen": "2026-12-20T11:02:02.626150+00:00",
+    "updated_at": "2026-12-14T09:24:44-05:00",
+    "title": "Cyber Threat Intelligence Analyst",
+    "company": "accenturefederalservices",
+    "alerted": true
+  },
+  "4728513005": {
+    "first_seen": "2026-12-20T11:02:03.369715+00:00",
+    "updated_at": "2026-10-20T12:21:38-04:00",
+    "title": "Application Security Engineer",
+    "company": "gleanwork",
+    "alerted": true
+  },
+  "8843577002": {
+    "first_seen": "2026-12-20T11:02:03.657961+00:00",
+    "updated_at": "2026-12-04T04:21:30-05:00",
+    "title": "Product Design New Grad (2027 Start)",
+    "company": "databricks",
+    "alerted": true
+  },
+  "8233889": {
+    "first_seen": "2026-12-20T11:02:04.407192+00:00",
+    "updated_at": "2026-12-15T17:31:47-05:00",
+    "title": "Offensive Security Engineer",
+    "company": "stripe",
     "alerted": true
   }
 }
