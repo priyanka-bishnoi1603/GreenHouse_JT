@@ -2,6 +2,21 @@
 _Filtered: USA/Remote · Cybersecurity & SOC roles only_
 
 
+## 📅 Run: 2026-12-21 09:41 UTC
+
+### 🔄 Application Security Engineer
+**gleanwork** · Engineering
+📍 Remote - US &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/gleanwork/jobs/4728513005)
+🕐 Updated: `2026-12-21T00:14:07-05:00` &nbsp;|&nbsp; ID: `4728513005`
+
+---
+### 🔄 Platform Security Engineer
+**gleanwork** · Engineering
+📍 Remote - US &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/gleanwork/jobs/4728507005)
+🕐 Updated: `2026-12-21T00:14:07-05:00` &nbsp;|&nbsp; ID: `4728507005`
+
+---
+
 ## 📅 Run: 2026-12-20 11:02 UTC
 
 ### 🆕 Application Security Engineer
