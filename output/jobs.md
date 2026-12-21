@@ -2,6 +2,15 @@
 _Filtered: USA/Remote · Cybersecurity & SOC roles only_
 
 
+## 📅 Run: 2026-12-21 19:28 UTC
+
+### 🔄 Intermediate Security Engineer, Security Incident Response Team (SIRT)
+**gitlab** · Security Operations
+📍 Remote, United States &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/gitlab/jobs/8950027002)
+🕐 Updated: `2026-12-21T12:32:48-05:00` &nbsp;|&nbsp; ID: `8950027002`
+
+---
+
 ## 📅 Run: 2026-12-21 09:41 UTC
 
 ### 🔄 Application Security Engineer
