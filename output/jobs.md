@@ -2,6 +2,15 @@
 _Filtered: USA/Remote · Cybersecurity & SOC roles only_
 
 
+## 📅 Run: 2026-12-22 15:43 UTC
+
+### 🆕 Cybersecurity Engineer
+**formlabs** · Systems
+📍 Somerville, MA &nbsp;|&nbsp; 🔗 [Apply Here](https://careers.formlabs.com/job/8509041/apply/?gh_jid=8509041)
+🕐 Updated: `2026-12-22T10:27:46-05:00` &nbsp;|&nbsp; ID: `8509041`
+
+---
+
 ## 📅 Run: 2026-12-22 07:59 UTC
 
 ### 🆕 Intermediate Security Engineer, Security Incident Response Team (SIRT)
