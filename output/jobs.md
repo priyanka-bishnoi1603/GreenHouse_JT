@@ -2,6 +2,15 @@
 _Filtered: USA/Remote · Cybersecurity & SOC roles only_
 
 
+## 📅 Run: 2026-12-22 21:03 UTC
+
+### 🔄 Cyber Threat Intelligence Analyst
+**accenturefederalservices** · 60024449 - AFS Cyber Resilience and Defense
+📍 Lorton, VA &nbsp;|&nbsp; 🔗 [Apply Here](https://boards.greenhouse.io/accenturefederalservices/jobs/4725690006?gh_jid=4725690006)
+🕐 Updated: `2026-12-22T12:36:58-05:00` &nbsp;|&nbsp; ID: `4725690006`
+
+---
+
 ## 📅 Run: 2026-12-22 15:43 UTC
 
 ### 🆕 Cybersecurity Engineer
