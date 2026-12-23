@@ -1,6 +1,6 @@
 {
   "__daily_alerts__": {
-    "2026-12-22": 2
+    "2026-12-23": 3
   },
   "8963033002": {
     "first_seen": "2026-12-16T03:12:27.094887+00:00",
@@ -287,6 +287,27 @@
     "updated_at": "2026-12-22T10:27:46-05:00",
     "title": "Cybersecurity Engineer",
     "company": "formlabs",
+    "alerted": true
+  },
+  "4687237006": {
+    "first_seen": "2026-12-23T01:22:23.376316+00:00",
+    "updated_at": "2026-12-22T19:06:02-05:00",
+    "title": "Cryptography Security Analyst ",
+    "company": "accenturefederalservices",
+    "alerted": true
+  },
+  "4738354006": {
+    "first_seen": "2026-12-23T01:22:23.380496+00:00",
+    "updated_at": "2026-12-22T18:47:04-05:00",
+    "title": "Digital Forensics Engineer ",
+    "company": "accenturefederalservices",
+    "alerted": true
+  },
+  "4738358006": {
+    "first_seen": "2026-12-23T01:22:23.384215+00:00",
+    "updated_at": "2026-12-22T18:59:37-05:00",
+    "title": "Incident Response Engineer",
+    "company": "accenturefederalservices",
     "alerted": true
   }
 }

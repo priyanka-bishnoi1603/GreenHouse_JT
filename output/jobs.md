@@ -2,6 +2,27 @@
 _Filtered: USA/Remote · Cybersecurity & SOC roles only_
 
 
+## 📅 Run: 2026-12-23 01:22 UTC
+
+### 🆕 Cryptography Security Analyst 
+**accenturefederalservices** · 60003782 - AFS Emerging Tech Security
+📍 Washington, DC &nbsp;|&nbsp; 🔗 [Apply Here](https://boards.greenhouse.io/accenturefederalservices/jobs/4687237006?gh_jid=4687237006)
+🕐 Updated: `2026-12-22T19:06:02-05:00` &nbsp;|&nbsp; ID: `4687237006`
+
+---
+### 🆕 Digital Forensics Engineer 
+**accenturefederalservices** · 60024449 - AFS Cyber Resilience and Defense
+📍 Washington, DC &nbsp;|&nbsp; 🔗 [Apply Here](https://boards.greenhouse.io/accenturefederalservices/jobs/4738354006?gh_jid=4738354006)
+🕐 Updated: `2026-12-22T18:47:04-05:00` &nbsp;|&nbsp; ID: `4738354006`
+
+---
+### 🆕 Incident Response Engineer
+**accenturefederalservices** · 60024449 - AFS Cyber Resilience and Defense
+📍 Washington, DC &nbsp;|&nbsp; 🔗 [Apply Here](https://boards.greenhouse.io/accenturefederalservices/jobs/4738358006?gh_jid=4738358006)
+🕐 Updated: `2026-12-22T18:59:37-05:00` &nbsp;|&nbsp; ID: `4738358006`
+
+---
+
 ## 📅 Run: 2026-12-22 21:03 UTC
 
 ### 🔄 Cyber Threat Intelligence Analyst
