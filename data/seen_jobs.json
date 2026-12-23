@@ -1,62 +1,6 @@
 {
   "__daily_alerts__": {
-    "2026-12-23": 3
-  },
-  "8963033002": {
-    "first_seen": "2026-12-16T03:12:27.094887+00:00",
-    "updated_at": "2026-12-15T09:37:45-05:00",
-    "title": "AI Security Engineer",
-    "company": "veracode",
-    "alerted": true
-  },
-  "8447860": {
-    "first_seen": "2026-12-16T03:12:27.590528+00:00",
-    "updated_at": "2026-12-08T17:17:24-05:00",
-    "title": "Threat Hunter",
-    "company": "tanium",
-    "alerted": true
-  },
-  "4728481006": {
-    "first_seen": "2026-12-16T03:12:29.755467+00:00",
-    "updated_at": "2026-12-14T09:24:44-05:00",
-    "title": "Cloud Security Engineer",
-    "company": "accenturefederalservices",
-    "alerted": true
-  },
-  "4721038006": {
-    "first_seen": "2026-12-16T03:12:29.757428+00:00",
-    "updated_at": "2026-12-14T09:24:44-05:00",
-    "title": "Cyber Incident Response Analyst",
-    "company": "accenturefederalservices",
-    "alerted": true
-  },
-  "4725690006": {
-    "first_seen": "2026-12-16T03:12:29.757753+00:00",
-    "updated_at": "2026-12-22T12:36:58-05:00",
-    "title": "Cyber Threat Intelligence Analyst",
-    "company": "accenturefederalservices",
-    "alerted": true
-  },
-  "4735683006": {
-    "first_seen": "2026-12-16T03:12:29.763730+00:00",
-    "updated_at": "2026-12-15T12:09:57-05:00",
-    "title": "Information System Security Engineer (ISSE) ",
-    "company": "accenturefederalservices",
-    "alerted": true
-  },
-  "4728507005": {
-    "first_seen": "2026-12-16T03:12:30.274656+00:00",
-    "updated_at": "2026-12-21T00:14:07-05:00",
-    "title": "Platform Security Engineer",
-    "company": "gleanwork",
-    "alerted": true
-  },
-  "8394654": {
-    "first_seen": "2026-12-16T03:12:31.563466+00:00",
-    "updated_at": "2026-12-12T04:46:40-05:00",
-    "title": "Product Security Engineer, Offensive Security",
-    "company": "coinbase",
-    "alerted": true
+    "2026-12-23": 10
   },
   "4704329006": {
     "first_seen": "2026-12-16T22:15:48.128750+00:00",
@@ -308,6 +252,55 @@
     "updated_at": "2026-12-22T18:59:37-05:00",
     "title": "Incident Response Engineer",
     "company": "accenturefederalservices",
+    "alerted": true
+  },
+  "8963033002": {
+    "first_seen": "2026-12-23T07:35:11.563528+00:00",
+    "updated_at": "2026-12-15T09:37:45-05:00",
+    "title": "AI Security Engineer",
+    "company": "veracode",
+    "alerted": true
+  },
+  "8447860": {
+    "first_seen": "2026-12-23T07:35:12.088380+00:00",
+    "updated_at": "2026-12-08T17:17:24-05:00",
+    "title": "Threat Hunter",
+    "company": "tanium",
+    "alerted": true
+  },
+  "4728481006": {
+    "first_seen": "2026-12-23T07:35:14.483373+00:00",
+    "updated_at": "2026-12-14T09:24:44-05:00",
+    "title": "Cloud Security Engineer",
+    "company": "accenturefederalservices",
+    "alerted": true
+  },
+  "4721038006": {
+    "first_seen": "2026-12-23T07:35:14.485401+00:00",
+    "updated_at": "2026-12-14T09:24:44-05:00",
+    "title": "Cyber Incident Response Analyst",
+    "company": "accenturefederalservices",
+    "alerted": true
+  },
+  "4725690006": {
+    "first_seen": "2026-12-23T07:35:14.485694+00:00",
+    "updated_at": "2026-12-22T12:36:58-05:00",
+    "title": "Cyber Threat Intelligence Analyst",
+    "company": "accenturefederalservices",
+    "alerted": true
+  },
+  "4728507005": {
+    "first_seen": "2026-12-23T07:35:15.134855+00:00",
+    "updated_at": "2026-12-21T00:14:07-05:00",
+    "title": "Platform Security Engineer",
+    "company": "gleanwork",
+    "alerted": true
+  },
+  "8394654": {
+    "first_seen": "2026-12-23T07:35:16.358927+00:00",
+    "updated_at": "2026-12-12T04:46:40-05:00",
+    "title": "Product Security Engineer, Offensive Security",
+    "company": "coinbase",
     "alerted": true
   }
 }
