@@ -2,6 +2,21 @@
 _Filtered: USA/Remote · Cybersecurity & SOC roles only_
 
 
+## 📅 Run: 2026-12-24 00:52 UTC
+
+### 🆕 Cybersecurity Incident Response Triage Analyst
+**accenturefederalservices** · 58283426 - AFS IT Security
+📍 Arlington, VA &nbsp;|&nbsp; 🔗 [Apply Here](https://boards.greenhouse.io/accenturefederalservices/jobs/4704329006?gh_jid=4704329006)
+🕐 Updated: `2026-12-16T11:02:06-05:00` &nbsp;|&nbsp; ID: `4704329006`
+
+---
+### 🆕 Security Engineer, Product Security
+**flexport** · Engineering, Security
+📍 Bellevue, Washington, United States &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/flexport/jobs/8490141)
+🕐 Updated: `2026-12-16T14:30:21-05:00` &nbsp;|&nbsp; ID: `8490141`
+
+---
+
 ## 📅 Run: 2026-12-23 07:35 UTC
 
 ### 🆕 AI Security Engineer
