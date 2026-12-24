@@ -1,20 +1,6 @@
 {
   "__daily_alerts__": {
-    "2026-12-24": 2
-  },
-  "4726812006": {
-    "first_seen": "2026-12-17T02:39:10.961533+00:00",
-    "updated_at": "2026-12-14T09:24:44-05:00",
-    "title": "Cloud Security Specialist",
-    "company": "accenturefederalservices",
-    "alerted": true
-  },
-  "5462972008": {
-    "first_seen": "2026-12-17T02:39:11.387963+00:00",
-    "updated_at": "2026-12-10T15:06:58-05:00",
-    "title": "Autonomous Systems Security Engineer",
-    "company": "anthropic",
-    "alerted": true
+    "2026-12-24": 4
   },
   "4707359006": {
     "first_seen": "2026-12-17T19:58:35.187015+00:00",
@@ -294,6 +280,20 @@
     "updated_at": "2026-12-16T14:30:21-05:00",
     "title": "Security Engineer, Product Security",
     "company": "flexport",
+    "alerted": true
+  },
+  "4726812006": {
+    "first_seen": "2026-12-24T06:59:35.995506+00:00",
+    "updated_at": "2026-12-14T09:24:44-05:00",
+    "title": "Cloud Security Specialist",
+    "company": "accenturefederalservices",
+    "alerted": true
+  },
+  "5462972008": {
+    "first_seen": "2026-12-24T06:59:36.360133+00:00",
+    "updated_at": "2026-12-10T15:06:58-05:00",
+    "title": "Autonomous Systems Security Engineer",
+    "company": "anthropic",
     "alerted": true
   }
 }

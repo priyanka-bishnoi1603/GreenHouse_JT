@@ -2,6 +2,21 @@
 _Filtered: USA/Remote · Cybersecurity & SOC roles only_
 
 
+## 📅 Run: 2026-12-24 06:59 UTC
+
+### 🆕 Cloud Security Specialist
+**accenturefederalservices** · 60038769 - AFS Secure Digital Core
+📍 Washington, DC &nbsp;|&nbsp; 🔗 [Apply Here](https://boards.greenhouse.io/accenturefederalservices/jobs/4726812006?gh_jid=4726812006)
+🕐 Updated: `2026-12-14T09:24:44-05:00` &nbsp;|&nbsp; ID: `4726812006`
+
+---
+### 🆕 Autonomous Systems Security Engineer
+**anthropic** · Security
+📍 Remote-Friendly (Travel Required) | San Francisco, CA &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/anthropic/jobs/5462972008)
+🕐 Updated: `2026-12-10T15:06:58-05:00` &nbsp;|&nbsp; ID: `5462972008`
+
+---
+
 ## 📅 Run: 2026-12-24 00:52 UTC
 
 ### 🆕 Cybersecurity Incident Response Triage Analyst
