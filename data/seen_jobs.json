@@ -1,13 +1,6 @@
 {
   "__daily_alerts__": {
-    "2026-12-24": 4
-  },
-  "4707359006": {
-    "first_seen": "2026-12-17T19:58:35.187015+00:00",
-    "updated_at": "2026-12-14T09:24:44-05:00",
-    "title": "Security Analyst",
-    "company": "accenturefederalservices",
-    "alerted": true
+    "2026-12-24": 6
   },
   "8335066": {
     "first_seen": "2026-12-18T08:48:03.801785+00:00",
@@ -294,6 +287,20 @@
     "updated_at": "2026-12-10T15:06:58-05:00",
     "title": "Autonomous Systems Security Engineer",
     "company": "anthropic",
+    "alerted": true
+  },
+  "4707359006": {
+    "first_seen": "2026-12-24T20:18:21.267376+00:00",
+    "updated_at": "2026-12-14T09:24:44-05:00",
+    "title": "Security Analyst",
+    "company": "accenturefederalservices",
+    "alerted": true
+  },
+  "4735774006": {
+    "first_seen": "2026-12-24T20:18:21.267621+00:00",
+    "updated_at": "2026-12-15T15:44:00-05:00",
+    "title": "Security Engineer",
+    "company": "accenturefederalservices",
     "alerted": true
   }
 }

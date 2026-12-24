@@ -2,6 +2,21 @@
 _Filtered: USA/Remote · Cybersecurity & SOC roles only_
 
 
+## 📅 Run: 2026-12-24 20:18 UTC
+
+### 🆕 Security Analyst
+**accenturefederalservices** · 56219060 - AFS Cyber Strategy Risk and Architecture
+📍 Herndon, VA &nbsp;|&nbsp; 🔗 [Apply Here](https://boards.greenhouse.io/accenturefederalservices/jobs/4707359006?gh_jid=4707359006)
+🕐 Updated: `2026-12-14T09:24:44-05:00` &nbsp;|&nbsp; ID: `4707359006`
+
+---
+### 🆕 Security Engineer
+**accenturefederalservices** · 60024445 - AFS Cyber Mission
+📍 Colorado Springs, CO &nbsp;|&nbsp; 🔗 [Apply Here](https://boards.greenhouse.io/accenturefederalservices/jobs/4735774006?gh_jid=4735774006)
+🕐 Updated: `2026-12-15T15:44:00-05:00` &nbsp;|&nbsp; ID: `4735774006`
+
+---
+
 ## 📅 Run: 2026-12-24 06:59 UTC
 
 ### 🆕 Cloud Security Specialist
