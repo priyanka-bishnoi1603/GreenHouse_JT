@@ -1,69 +1,6 @@
 {
   "__daily_alerts__": {
-    "2026-12-24": 6
-  },
-  "8335066": {
-    "first_seen": "2026-12-18T08:48:03.801785+00:00",
-    "updated_at": "2026-12-14T14:01:07-05:00",
-    "title": "Security Engineer",
-    "company": "tanium",
-    "alerted": true
-  },
-  "8176398": {
-    "first_seen": "2026-12-18T08:48:03.801848+00:00",
-    "updated_at": "2026-12-14T15:53:03-05:00",
-    "title": "Security Engineering Intern",
-    "company": "tanium",
-    "alerted": true
-  },
-  "4721880006": {
-    "first_seen": "2026-12-18T08:48:05.872993+00:00",
-    "updated_at": "2026-12-14T09:24:44-05:00",
-    "title": "Cloud Security Engineer Mid",
-    "company": "accenturefederalservices",
-    "alerted": true
-  },
-  "4691258006": {
-    "first_seen": "2026-12-18T08:48:05.880076+00:00",
-    "updated_at": "2026-12-14T09:24:44-05:00",
-    "title": "IAM Engineer",
-    "company": "accenturefederalservices",
-    "alerted": true
-  },
-  "4724033006": {
-    "first_seen": "2026-12-18T08:48:05.890179+00:00",
-    "updated_at": "2026-12-14T09:24:44-05:00",
-    "title": "Security Engineer (Cross-Functional) - SME",
-    "company": "accenturefederalservices",
-    "alerted": true
-  },
-  "7867389": {
-    "first_seen": "2026-12-18T08:48:07.340227+00:00",
-    "updated_at": "2026-12-15T17:31:43-05:00",
-    "title": "Cloud Security Engineer",
-    "company": "stripe",
-    "alerted": true
-  },
-  "8415869": {
-    "first_seen": "2026-12-18T08:48:07.516392+00:00",
-    "updated_at": "2026-12-12T04:46:51-05:00",
-    "title": "Security Engineer Intern",
-    "company": "coinbase",
-    "alerted": true
-  },
-  "8331442": {
-    "first_seen": "2026-12-18T08:48:11.179520+00:00",
-    "updated_at": "2026-12-01T14:51:58-05:00",
-    "title": "3D Print Optimization Engineer - June 2027 New Grads",
-    "company": "formlabs",
-    "alerted": true
-  },
-  "8331440": {
-    "first_seen": "2026-12-18T08:48:11.179614+00:00",
-    "updated_at": "2026-12-01T14:51:42-05:00",
-    "title": "3D Print Optimization Engineer - June 2027 New Grads",
-    "company": "formlabs",
-    "alerted": false
+    "2026-12-25": 8
   },
   "8397860": {
     "first_seen": "2026-12-18T23:41:14.479452+00:00",
@@ -302,5 +239,68 @@
     "title": "Security Engineer",
     "company": "accenturefederalservices",
     "alerted": true
+  },
+  "8335066": {
+    "first_seen": "2026-12-25T14:37:00.992113+00:00",
+    "updated_at": "2026-12-14T14:01:07-05:00",
+    "title": "Security Engineer",
+    "company": "tanium",
+    "alerted": true
+  },
+  "8176398": {
+    "first_seen": "2026-12-25T14:37:00.992181+00:00",
+    "updated_at": "2026-12-14T15:53:03-05:00",
+    "title": "Security Engineering Intern",
+    "company": "tanium",
+    "alerted": true
+  },
+  "4721880006": {
+    "first_seen": "2026-12-25T14:37:03.161932+00:00",
+    "updated_at": "2026-12-14T09:24:44-05:00",
+    "title": "Cloud Security Engineer Mid",
+    "company": "accenturefederalservices",
+    "alerted": true
+  },
+  "4691258006": {
+    "first_seen": "2026-12-25T14:37:03.169825+00:00",
+    "updated_at": "2026-12-14T09:24:44-05:00",
+    "title": "IAM Engineer",
+    "company": "accenturefederalservices",
+    "alerted": true
+  },
+  "4724033006": {
+    "first_seen": "2026-12-25T14:37:03.181386+00:00",
+    "updated_at": "2026-12-14T09:24:44-05:00",
+    "title": "Security Engineer (Cross-Functional) - SME",
+    "company": "accenturefederalservices",
+    "alerted": true
+  },
+  "7867389": {
+    "first_seen": "2026-12-25T14:37:04.669610+00:00",
+    "updated_at": "2026-12-15T17:31:43-05:00",
+    "title": "Cloud Security Engineer",
+    "company": "stripe",
+    "alerted": true
+  },
+  "8415869": {
+    "first_seen": "2026-12-25T14:37:04.793007+00:00",
+    "updated_at": "2026-12-12T04:46:51-05:00",
+    "title": "Security Engineer Intern",
+    "company": "coinbase",
+    "alerted": true
+  },
+  "8331440": {
+    "first_seen": "2026-12-25T14:37:08.291038+00:00",
+    "updated_at": "2026-12-01T14:51:42-05:00",
+    "title": "3D Print Optimization Engineer - June 2027 New Grads",
+    "company": "formlabs",
+    "alerted": true
+  },
+  "8331442": {
+    "first_seen": "2026-12-25T14:37:08.291152+00:00",
+    "updated_at": "2026-12-01T14:51:58-05:00",
+    "title": "3D Print Optimization Engineer - June 2027 New Grads",
+    "company": "formlabs",
+    "alerted": false
   }
 }
