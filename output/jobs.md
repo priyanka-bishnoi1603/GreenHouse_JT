@@ -2,6 +2,15 @@
 _Filtered: USA/Remote · Cybersecurity & SOC roles only_
 
 
+## 📅 Run: 2026-12-25 23:58 UTC
+
+### 🆕 Infrastructure Security Engineer
+**upstart** · Engineering Department
+📍 United States | Remote &nbsp;|&nbsp; 🔗 [Apply Here](https://careers.upstart.com/jobs?gh_jid=8397860)
+🕐 Updated: `2026-12-18T17:38:42-05:00` &nbsp;|&nbsp; ID: `8397860`
+
+---
+
 ## 📅 Run: 2026-12-25 14:37 UTC
 
 ### 🆕 Security Engineer
