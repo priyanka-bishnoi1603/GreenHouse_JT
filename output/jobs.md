@@ -2,6 +2,15 @@
 _Filtered: USA/Remote · Cybersecurity & SOC roles only_
 
 
+## 📅 Run: 2026-12-28 20:35 UTC
+
+### 🔄 Offensive Hardware Security Engineer, Platform Security
+**anthropic** · Security
+📍 New York City, NY; San Francisco, CA; Seattle, WA &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/anthropic/jobs/5501536008)
+🕐 Updated: `2026-12-28T12:52:24-05:00` &nbsp;|&nbsp; ID: `5501536008`
+
+---
+
 ## 📅 Run: 2026-12-27 12:07 UTC
 
 ### 🆕 Application Security Engineer
