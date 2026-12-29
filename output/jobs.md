@@ -2,6 +2,15 @@
 _Filtered: USA/Remote · Cybersecurity & SOC roles only_
 
 
+## 📅 Run: 2026-12-29 18:48 UTC
+
+### 🆕 Cybersecurity Engineer
+**formlabs** · Systems
+📍 Somerville, MA &nbsp;|&nbsp; 🔗 [Apply Here](https://careers.formlabs.com/job/8509041/apply/?gh_jid=8509041)
+🕐 Updated: `2026-12-22T10:27:46-05:00` &nbsp;|&nbsp; ID: `8509041`
+
+---
+
 ## 📅 Run: 2026-12-28 20:35 UTC
 
 ### 🔄 Offensive Hardware Security Engineer, Platform Security
