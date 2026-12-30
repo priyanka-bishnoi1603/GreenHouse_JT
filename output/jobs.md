@@ -2,6 +2,27 @@
 _Filtered: USA/Remote · Cybersecurity & SOC roles only_
 
 
+## 📅 Run: 2026-12-30 20:54 UTC
+
+### 🆕 AI FDE (Forward Deployed Engineer) - New Grad (2027)
+**databricks** · Professional Services Operations
+📍 New York City, New York; San Francisco, California &nbsp;|&nbsp; 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002)
+🕐 Updated: `2026-12-30T14:39:16-05:00` &nbsp;|&nbsp; ID: `8975456002`
+
+---
+### 🔄 Cryptography Security Analyst 
+**accenturefederalservices** · 60003782 - AFS Emerging Tech Security
+📍 Washington, DC &nbsp;|&nbsp; 🔗 [Apply Here](https://boards.greenhouse.io/accenturefederalservices/jobs/4687237006?gh_jid=4687237006)
+🕐 Updated: `2026-12-30T14:14:12-05:00` &nbsp;|&nbsp; ID: `4687237006`
+
+---
+### 🔄 Product Security Engineer, Offensive Security
+**coinbase** · Security & Privacy
+📍 Dallas, TX &nbsp;|&nbsp; 🔗 [Apply Here](https://www.coinbase.com/careers/positions/8394654?gh_jid=8394654)
+🕐 Updated: `2026-12-30T14:16:22-05:00` &nbsp;|&nbsp; ID: `8394654`
+
+---
+
 ## 📅 Run: 2026-12-30 14:36 UTC
 
 ### 🆕 AI Security Engineer

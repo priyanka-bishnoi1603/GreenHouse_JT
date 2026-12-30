@@ -1,6 +1,6 @@
 {
   "__daily_alerts__": {
-    "2026-12-30": 10
+    "2026-12-30": 11
   },
   "4704329006": {
     "first_seen": "2026-12-24T00:52:47.246067+00:00",
@@ -228,7 +228,7 @@
   },
   "4687237006": {
     "first_seen": "2026-12-30T06:17:25.416366+00:00",
-    "updated_at": "2026-12-22T19:06:02-05:00",
+    "updated_at": "2026-12-30T14:14:12-05:00",
     "title": "Cryptography Security Analyst ",
     "company": "accenturefederalservices",
     "alerted": true
@@ -291,9 +291,16 @@
   },
   "8394654": {
     "first_seen": "2026-12-30T14:36:49.627247+00:00",
-    "updated_at": "2026-12-12T04:46:40-05:00",
+    "updated_at": "2026-12-30T14:16:22-05:00",
     "title": "Product Security Engineer, Offensive Security",
     "company": "coinbase",
+    "alerted": true
+  },
+  "8975456002": {
+    "first_seen": "2026-12-30T20:54:04.141355+00:00",
+    "updated_at": "2026-12-30T14:39:16-05:00",
+    "title": "AI FDE (Forward Deployed Engineer) - New Grad (2027)",
+    "company": "databricks",
     "alerted": true
   }
 }
