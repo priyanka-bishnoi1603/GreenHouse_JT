@@ -2,6 +2,57 @@
 _Filtered: USA/Remote · Cybersecurity & SOC roles only_
 
 
+## 📅 Run: 2026-12-30 14:36 UTC
+
+### 🆕 AI Security Engineer
+**veracode** · Research and Security
+📍 Burlington, MA OR US Remote &nbsp;|&nbsp; 🔗 [Apply Here](https://www.veracode.com/career/job?gh_jid=8963033002)
+🕐 Updated: `2026-12-15T09:37:45-05:00` &nbsp;|&nbsp; ID: `8963033002`
+
+---
+### 🆕 Threat Hunter
+**tanium** · Threat Hunters
+📍 Reston, VA (Hybrid) &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/tanium/jobs/8447860)
+🕐 Updated: `2026-12-08T17:17:24-05:00` &nbsp;|&nbsp; ID: `8447860`
+
+---
+### 🆕 Cloud Security Engineer
+**accenturefederalservices** · 60024449 - AFS Cyber Resilience and Defense
+📍 Chantilly, VA &nbsp;|&nbsp; 🔗 [Apply Here](https://boards.greenhouse.io/accenturefederalservices/jobs/4728481006?gh_jid=4728481006)
+🕐 Updated: `2026-12-14T09:24:44-05:00` &nbsp;|&nbsp; ID: `4728481006`
+
+---
+### 🆕 Cyber Incident Response Analyst
+**accenturefederalservices** · 60024449 - AFS Cyber Resilience and Defense
+📍 Leesburg, VA &nbsp;|&nbsp; 🔗 [Apply Here](https://boards.greenhouse.io/accenturefederalservices/jobs/4721038006?gh_jid=4721038006)
+🕐 Updated: `2026-12-14T09:24:44-05:00` &nbsp;|&nbsp; ID: `4721038006`
+
+---
+### 🆕 Cyber Threat Intelligence Analyst
+**accenturefederalservices** · 60024449 - AFS Cyber Resilience and Defense
+📍 Lorton, VA &nbsp;|&nbsp; 🔗 [Apply Here](https://boards.greenhouse.io/accenturefederalservices/jobs/4725690006?gh_jid=4725690006)
+🕐 Updated: `2026-12-22T12:36:58-05:00` &nbsp;|&nbsp; ID: `4725690006`
+
+---
+### 🆕 Platform Security Engineer
+**gleanwork** · Engineering
+📍 Remote - US &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/gleanwork/jobs/4728507005)
+🕐 Updated: `2026-12-21T00:14:07-05:00` &nbsp;|&nbsp; ID: `4728507005`
+
+---
+### 🆕 Product Security Engineer, Offensive Security
+**coinbase** · Security & Privacy
+📍 Dallas, TX &nbsp;|&nbsp; 🔗 [Apply Here](https://www.coinbase.com/careers/positions/8394654?gh_jid=8394654)
+🕐 Updated: `2026-12-12T04:46:40-05:00` &nbsp;|&nbsp; ID: `8394654`
+
+---
+### 🔄 Security Engineer, Product Security
+**flexport** · Engineering, Security
+📍 Bellevue, Washington, United States &nbsp;|&nbsp; 🔗 [Apply Here](https://job-boards.greenhouse.io/flexport/jobs/8490141)
+🕐 Updated: `2026-12-30T02:20:06-05:00` &nbsp;|&nbsp; ID: `8490141`
+
+---
+
 ## 📅 Run: 2026-12-30 06:17 UTC
 
 ### 🆕 Cryptography Security Analyst 
