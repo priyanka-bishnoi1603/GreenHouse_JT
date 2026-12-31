@@ -1,20 +1,6 @@
 {
   "__daily_alerts__": {
-    "2026-12-30": 11
-  },
-  "4704329006": {
-    "first_seen": "2026-12-24T00:52:47.246067+00:00",
-    "updated_at": "2026-12-16T11:02:06-05:00",
-    "title": "Cybersecurity Incident Response Triage Analyst",
-    "company": "accenturefederalservices",
-    "alerted": true
-  },
-  "8490141": {
-    "first_seen": "2026-12-24T00:52:54.327406+00:00",
-    "updated_at": "2026-12-30T02:20:06-05:00",
-    "title": "Security Engineer, Product Security",
-    "company": "flexport",
-    "alerted": true
+    "2026-12-31": 2
   },
   "4726812006": {
     "first_seen": "2026-12-24T06:59:35.995506+00:00",
@@ -301,6 +287,20 @@
     "updated_at": "2026-12-30T14:39:16-05:00",
     "title": "AI FDE (Forward Deployed Engineer) - New Grad (2027)",
     "company": "databricks",
+    "alerted": true
+  },
+  "4704329006": {
+    "first_seen": "2026-12-31T01:28:44.393810+00:00",
+    "updated_at": "2026-12-16T11:02:06-05:00",
+    "title": "Cybersecurity Incident Response Triage Analyst",
+    "company": "accenturefederalservices",
+    "alerted": true
+  },
+  "8490141": {
+    "first_seen": "2026-12-31T01:28:51.994269+00:00",
+    "updated_at": "2026-12-30T02:20:06-05:00",
+    "title": "Security Engineer, Product Security",
+    "company": "flexport",
     "alerted": true
   }
 }
