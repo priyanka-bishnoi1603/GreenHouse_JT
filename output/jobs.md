@@ -2,6 +2,15 @@
 _Filtered: USA/Remote · Cybersecurity & SOC roles only_
 
 
+## 📅 Run: 2027-01-01 02:45 UTC
+
+### 🔄 AI FDE (Forward Deployed Engineer) - New Grad (2027)
+**databricks** · Professional Services Operations
+📍 New York City, New York; San Francisco, California &nbsp;|&nbsp; 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002)
+🕐 Updated: `2026-12-31T18:16:27-05:00` &nbsp;|&nbsp; ID: `8975456002`
+
+---
+
 ## 📅 Run: 2026-12-31 22:14 UTC
 
 ### 🆕 Security Analyst
