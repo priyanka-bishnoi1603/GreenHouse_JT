@@ -1,13 +1,6 @@
 {
   "__daily_alerts__": {
-    "2027-01-01": 8
-  },
-  "8397860": {
-    "first_seen": "2026-12-25T23:58:07.432809+00:00",
-    "updated_at": "2026-12-18T17:38:42-05:00",
-    "title": "Infrastructure Security Engineer",
-    "company": "upstart",
-    "alerted": true
+    "2027-01-02": 1
   },
   "4734610006": {
     "first_seen": "2026-12-26T05:06:23.767808+00:00",
@@ -302,5 +295,12 @@
     "title": "3D Print Optimization Engineer - June 2027 New Grads",
     "company": "formlabs",
     "alerted": false
+  },
+  "8397860": {
+    "first_seen": "2027-01-02T00:12:09.151076+00:00",
+    "updated_at": "2026-12-18T17:38:42-05:00",
+    "title": "Infrastructure Security Engineer",
+    "company": "upstart",
+    "alerted": true
   }
 }
